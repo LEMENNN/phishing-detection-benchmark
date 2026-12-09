@@ -1,6 +1,6 @@
 # Détection de phishing : ML classique vs fine-tuning vs LLM
 
-[![CI](https://github.com/<github-user>/phishing-detection-benchmark/actions/workflows/ci.yml/badge.svg)](https://github.com/<github-user>/phishing-detection-benchmark/actions/workflows/ci.yml)
+[![CI](https://github.com/LEMENNN/phishing-detection-benchmark/actions/workflows/ci.yml/badge.svg)](https://github.com/LEMENNN/phishing-detection-benchmark/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Python](https://img.shields.io/badge/python-3.11%2B-blue)
 
