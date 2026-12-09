@@ -79,11 +79,11 @@ Fini quand : la CI est verte sur un dépôt sans code métier.
 
 Objectif : un dataset propre, découpé une fois pour toutes.
 
-- [ ] Script `src/data/download.py` qui télécharge le dataset depuis Hugging Face
-- [ ] Script `src/data/clean.py` : vides, doublons exacts, quasi-doublons ; journaliser combien de lignes sont retirées
-- [ ] Script `src/data/split.py` : découpage stratifié 70/15/15, graine fixe, index sauvegardés dans `data/splits/`
-- [ ] Notebook `01_eda.ipynb` : répartition des classes, longueur des emails, mots fréquents par classe, exemples mal étiquetés
-- [ ] Tests unitaires : pas de recouvrement entre train, validation et test
+- [x] Script `src/data/download.py` qui télécharge le dataset depuis Hugging Face
+- [x] Script `src/data/clean.py` : vides, doublons exacts, quasi-doublons ; journaliser combien de lignes sont retirées
+- [x] Script `src/data/split.py` : découpage stratifié 70/15/15, graine fixe, index sauvegardés dans `data/splits/`
+- [x] Notebook `01_eda.ipynb` : répartition des classes, longueur des emails, mots fréquents par classe, exemples mal étiquetés
+- [x] Tests unitaires : pas de recouvrement entre train, validation et test
 
 Fini quand : `make data` recrée les trois fichiers à l'identique, et le test vérifie l'absence de fuite.
 
