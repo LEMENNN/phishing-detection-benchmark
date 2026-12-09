@@ -2,11 +2,24 @@
 
 from __future__ import annotations
 
+import logging
+
 import typer
 
 from phishbench import __version__
+from phishbench.config import load_config
 
 app = typer.Typer(help="Benchmark de détection de phishing.", no_args_is_help=True)
+
+
+@app.callback()
+def main(verbose: bool = typer.Option(False, "--verbose", "-v", help="Logs détaillés.")) -> None:
+    """Benchmark de détection de phishing."""
+    logging.basicConfig(
+        level=logging.DEBUG if verbose else logging.INFO,
+        format="%(asctime)s %(levelname)s %(name)s: %(message)s",
+        datefmt="%H:%M:%S",
+    )
 
 
 def _not_implemented(phase: str) -> None:
@@ -21,9 +34,13 @@ def version() -> None:
 
 
 @app.command()
-def data() -> None:
+def data(
+    force_download: bool = typer.Option(False, help="Retélécharge les données brutes."),
+) -> None:
     """Télécharge, nettoie et découpe le dataset."""
-    _not_implemented("phase 1")
+    from phishbench.data import pipeline
+
+    pipeline.run(load_config("data"), force_download=force_download)
 
 
 @app.command()
