@@ -29,7 +29,7 @@ eval: ## Évalue les modèles et génère reports/results.md
 	uv run phishbench evaluate
 
 mlflow: ## Ouvre l'interface MLflow sur http://127.0.0.1:5000
-	uv run mlflow ui --backend-store-uri ./mlruns
+	uv run mlflow ui --backend-store-uri sqlite:///mlflow.db
 
 clean: ## Supprime les caches
 	rm -rf .pytest_cache .ruff_cache .coverage htmlcov

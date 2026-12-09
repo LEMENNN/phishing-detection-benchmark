@@ -13,5 +13,5 @@ def test_version() -> None:
 
 
 def test_unimplemented_command_fails_cleanly() -> None:
-    result = runner.invoke(app, ["train"])
+    result = runner.invoke(app, ["evaluate"])
     assert result.exit_code == 1

@@ -46,7 +46,17 @@ def data(
 @app.command()
 def train(model: str = typer.Option("all", help="logreg, xgboost, distilbert ou all")) -> None:
     """Entraîne un modèle (ou tous) et enregistre le run dans MLflow."""
-    _not_implemented("phases 2 et 3")
+    classical = ["logreg", "xgboost"]
+    if model == "distilbert":
+        _not_implemented("phase 3")
+    if model not in [*classical, "all"]:
+        raise typer.BadParameter(f"modèle inconnu : {model}")
+
+    from phishbench.models import train_classical
+
+    for name in classical if model == "all" else [model]:
+        train_classical.train(name)
+    typer.echo(f"Tableau écrit dans {train_classical.write_validation_table()}")
 
 
 @app.command()
