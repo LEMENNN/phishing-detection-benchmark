@@ -55,7 +55,9 @@ def build_xgboost(config: dict[str, Any], y_train: Any, seed: int = 42) -> Pipel
     transformers: list[tuple[str, Any, Any]] = [("tfidf", _tfidf(config["tfidf"]), "text")]
     if config.get("use_handcrafted_features", True):
         transformers.append(("feat", HandcraftedFeatures(), "text"))
-    features = ColumnTransformer(transformers, sparse_threshold=1.0, verbose_feature_names_out=False)
+    features = ColumnTransformer(
+        transformers, sparse_threshold=1.0, verbose_feature_names_out=False
+    )
     return Pipeline(
         [
             ("to_frame", FunctionTransformer(_to_frame)),

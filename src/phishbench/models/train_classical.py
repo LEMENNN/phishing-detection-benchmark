@@ -111,8 +111,13 @@ def train(name: str, data_config: dict[str, Any] | None = None) -> dict[str, Any
         pd.DataFrame(results).to_csv(out_dir / "cv_results.csv", index=False)
         mlflow.log_params({f"best.{k}": v for k, v in search.best_params_.items()})
         mlflow.log_metrics(cv_metrics)
-        logger.info("%s : meilleurs paramètres %s, F1 CV %.4f ± %.4f", name,
-                    search.best_params_, cv_metrics["cv_f1_mean"], cv_metrics["cv_f1_std"])
+        logger.info(
+            "%s : meilleurs paramètres %s, F1 CV %.4f ± %.4f",
+            name,
+            search.best_params_,
+            cv_metrics["cv_f1_mean"],
+            cv_metrics["cv_f1_std"],
+        )
 
         pipeline: Pipeline = search.best_estimator_
         refit_seconds = float(search.refit_time_)
@@ -134,15 +139,28 @@ def train(name: str, data_config: dict[str, Any] | None = None) -> dict[str, Any
 
         figures = out_dir / "figures"
         figures.mkdir(exist_ok=True)
-        mlflow.log_artifact(str(confusion_matrix_plot(
-            val_metrics, f"{name} – validation (seuil {threshold:.2f})",
-            figures / "confusion_matrix_val.png")))
+        mlflow.log_artifact(
+            str(
+                confusion_matrix_plot(
+                    val_metrics,
+                    f"{name} - validation (seuil {threshold:.2f})",
+                    figures / "confusion_matrix_val.png",
+                )
+            )
+        )
         weights = explain(name, pipeline, x_val)
         weights.rename("weight").to_csv(out_dir / "top_features.csv")
         xlabel = "coefficient" if name == "logreg" else "importance SHAP moyenne (signe = effet)"
-        mlflow.log_artifact(str(importance_plot(
-            weights, f"{name} : features les plus influentes", xlabel,
-            figures / "top_features.png")))
+        mlflow.log_artifact(
+            str(
+                importance_plot(
+                    weights,
+                    f"{name} : features les plus influentes",
+                    xlabel,
+                    figures / "top_features.png",
+                )
+            )
+        )
         mlflow.log_artifact(str(out_dir / "top_features.csv"))
         mlflow.log_artifact(str(out_dir / "cv_results.csv"))
 
@@ -169,8 +187,14 @@ def train(name: str, data_config: dict[str, Any] | None = None) -> dict[str, Any
                 "phishbench",
             ],
         )
-        logger.info("%s : F1 val %.4f (seuil %.3f), rappel %.4f, latence %.2f ms", name,
-                    val_metrics["f1"], threshold, val_metrics["recall"], latency)
+        logger.info(
+            "%s : F1 val %.4f (seuil %.3f), rappel %.4f, latence %.2f ms",
+            name,
+            val_metrics["f1"],
+            threshold,
+            val_metrics["recall"],
+            latency,
+        )
     return summary
 
 
