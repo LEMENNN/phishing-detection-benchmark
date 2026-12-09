@@ -3,13 +3,17 @@ name: logreg
 tfidf:
   ngram_range: [1, 2]
   min_df: 2
+  max_df: 0.95
   max_features: 100000
   sublinear_tf: true
+  strip_accents: unicode
 model:
-  C: 1.0
+  C: 100.0
   class_weight: balanced
-  max_iter: 1000
+  max_iter: 2000
 cv:
   folds: 5
+  scoring: f1
+  # Recherche d'hyperparamètres : le meilleur C remplace `model.C`
   grid:
-    C: [0.1, 1.0, 10.0]
+    model__C: [1.0, 10.0, 100.0, 1000.0]
