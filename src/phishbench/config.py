@@ -22,3 +22,9 @@ def load_config(name: str, configs_dir: Path = CONFIGS_DIR) -> dict[str, Any]:
     if not isinstance(config, dict):
         raise ValueError(f"{path} doit contenir un dictionnaire YAML.")
     return config
+
+
+def resolve_path(path: str | Path, root: Path = PROJECT_ROOT) -> Path:
+    """Rend absolu un chemin de config, relatif à la racine du projet."""
+    path = Path(path)
+    return path if path.is_absolute() else root / path

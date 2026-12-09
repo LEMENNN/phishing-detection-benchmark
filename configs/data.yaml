@@ -1,14 +1,24 @@
 # Données et protocole d'évaluation (à figer avant tout entraînement)
 seed: 42
 dataset:
-  hf_name: zefang-liu/phishing-email-dataset
+  repo_id: zefang-liu/phishing-email-dataset
+  filename: Phishing_Email.csv
+  # Révision figée du dépôt Hugging Face : garantit les mêmes données à chaque `make data`
+  revision: 34085a032c123ca237f314a01a67909cdea35e34
   text_column: Email Text
   label_column: Email Type
   positive_label: Phishing Email
 paths:
-  raw_dir: data/raw
-  processed_dir: data/processed
+  raw_file: data/raw/phishing_email.csv
+  processed_file: data/processed/emails.parquet
+  cleaning_report: data/processed/cleaning_report.json
   splits_dir: data/splits
+dedup:
+  # Quasi-doublons par MinHash + LSH sur des 5-grammes de mots : deux emails dont la
+  # similarité de Jaccard estimée dépasse le seuil sont fusionnés, un seul est gardé.
+  similarity_threshold: 0.8
+  shingle_size: 5
+  num_perm: 128
 split:
   train: 0.70
   val: 0.15
