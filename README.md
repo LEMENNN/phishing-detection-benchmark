@@ -6,13 +6,26 @@
 
 Benchmark de 5 détecteurs de phishing sur les mêmes données : TF-IDF + régression logistique, XGBoost, DistilBERT fine-tuné, et qwen3 en zero-shot et few-shot. On compare la qualité (F1, rappel, ROC-AUC), la latence, le coût et la généralisation à un corpus jamais vu.
 
-> **Statut : en construction (phase 1 sur 7 terminée).** Feuille de route : [`docs/ROADMAP.md`](docs/ROADMAP.md).
+> **Statut : en construction (phase 2 sur 7 terminée : baselines de ML classique).** Feuille de route : [`docs/ROADMAP.md`](docs/ROADMAP.md).
 
 ## Conclusion
 
 _À venir après l'évaluation sur le test gelé (phase 5)._
 
 ## Résultats
+
+### Validation (provisoire)
+
+Les deux baselines de ML classique sur la validation. Le seuil est choisi sur cette même validation : les scores de référence seront ceux du test gelé, en phase 5. Détail dans [`reports/validation_results.md`](reports/validation_results.md).
+
+| Modèle | F1 | Précision | Rappel | ROC-AUC | F1 CV (5 plis) | Latence / email |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| TF-IDF + régression logistique | 0,983 | 0,984 | 0,983 | 0,999 | 0,979 ± 0,004 | 0,9 ms |
+| XGBoost (TF-IDF + 8 features construites) | 0,971 | 0,963 | 0,978 | 0,998 | 0,966 ± 0,006 | 3,6 ms |
+
+Sur du texte creux et de grande dimension, un modèle linéaire bat le boosting d'arbres, en étant 4 fois plus rapide à la prédiction et 10 fois plus rapide à l'entraînement.
+
+### Final (test gelé)
 
 | Modèle | F1 | Précision | Rappel | ROC-AUC | Latence / email | Coût / 1 000 emails |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -21,6 +34,20 @@ _À venir après l'évaluation sur le test gelé (phase 5)._
 | DistilBERT fine-tuné | – | – | – | – | – | – |
 | qwen3 zero-shot | – | – | – | – | – | – |
 | qwen3 few-shot | – | – | – | – | – | – |
+
+### Ce que les modèles ont vraiment appris
+
+| Régression logistique : coefficients | XGBoost : valeurs SHAP |
+| --- | --- |
+| ![Coefficients](reports/figures/logreg_coefficients.png) | ![SHAP](reports/figures/xgboost_shap.png) |
+
+Les deux modèles s'appuient en partie sur des **artefacts de source**, pas sur des indices de phishing :
+
+- `enron` est le mot le plus « légitime » pour la régression logistique (coefficient −21,8, presque deux fois plus que le suivant) et la 2ᵉ feature de XGBoost.
+- **Les années** : `2000`, `2001` et `2002` poussent vers « légitime », `2004` et `2005` vers « phishing ». Les deux classes ne viennent pas de la même période.
+- **La part de majuscules** est la feature la plus importante de XGBoost : une partie des corpus de phishing a été mise en minuscules, pas les emails légitimes qui l'accompagnent.
+
+Les vrais indices de phishing sont bien présents (`click here`, `your`, points d'exclamation, mots d'urgence, montants), mais ils ne sont pas seuls. Les scores près de 98 % surestiment donc la capacité à détecter du phishing réel : c'est ce que mesurera le test de généralisation (phase 5).
 
 ## Lancer le projet
 
@@ -31,7 +58,9 @@ make install
 make data && make train && make eval
 ```
 
-Autres commandes : `make help`.
+Autres commandes : `make help`. Les expériences sont suivies dans MLflow (`make mlflow`, puis http://127.0.0.1:5000) :
+
+![Run MLflow de la régression logistique](reports/figures/mlflow_run.png)
 
 ## Méthode
 
@@ -84,6 +113,7 @@ Le détail est dans [`data/processed/cleaning_report.json`](data/processed/clean
 
 - La classe « phishing » du dataset mélange hameçonnage et spam commercial ; les résultats portent sur cette définition.
 - Les emails légitimes viennent de quelques corpus publics anciens (Enron, Ling-Spam, SpamAssassin) dont le vocabulaire et la mise en forme sont reconnaissables.
+- Le signe des importances SHAP affiché pour XGBoost est l'effet moyen quand la feature est présente : une approximation pour les features continues.
 - Après déduplication, 1,3 % des emails du test partagent encore leurs 300 premiers caractères avec un email du train : variantes d'une même campagne de spam ou newsletters au même en-tête.
 
 ## Sources et travaux liés

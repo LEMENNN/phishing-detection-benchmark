@@ -24,8 +24,8 @@ Le projet est terminé quand un recruteur peut, en 2 minutes sur le README, voir
 - [ ] Un tableau final : 5 modèles × F1, précision, rappel, ROC-AUC, latence par email, coût pour 1 000 emails
 - [ ] Un test de généralisation sur un second dataset jamais vu pendant l'entraînement
 - [ ] Une analyse d'erreurs : 10 faux positifs et 10 faux négatifs commentés
-- [ ] Une explicabilité : les mots qui pèsent le plus (coefficients ou SHAP) pour la baseline
-- [ ] Toutes les expériences suivies dans MLflow, avec une capture d'écran dans le README
+- [x] Une explicabilité : les mots qui pèsent le plus (coefficients ou SHAP) pour la baseline
+- [x] Toutes les expériences suivies dans MLflow, avec une capture d'écran dans le README
 - [ ] Une API FastAPI `POST /predict` dans une image Docker
 - [ ] Une démo : GIF ou vidéo de 30 secondes, et idéalement un Space Hugging Face en ligne
 - [ ] Une CI GitHub Actions verte (lint + tests)
@@ -71,7 +71,7 @@ Objectif : un dépôt vide mais déjà professionnel.
 - [x] Configurer `ruff` (lint + format) et `pre-commit`
 - [x] Créer l’arborescence (section Structure) et un `Makefile` avec `make data`, `make train`, `make eval`, `make test`
 - [ ] CI GitHub Actions : lint + tests sur chaque push
-- [ ] Lancer MLflow en local (`mlflow ui`)
+- [x] Lancer MLflow en local (`mlflow ui`)
 
 Fini quand : la CI est verte sur un dépôt sans code métier.
 
@@ -91,12 +91,12 @@ Fini quand : `make data` recrée les trois fichiers à l'identique, et le test v
 
 Objectif : des références solides que le deep learning doit battre.
 
-- [ ] Modèle 1 : TF-IDF (mots + bigrammes) + régression logistique
-- [ ] Modèle 2 : XGBoost sur TF-IDF + features construites (nombre de liens, domaines, mots d'urgence, majuscules, montants)
-- [ ] Validation croisée 5 plis sur le train, recherche d'hyperparamètres simple
-- [ ] Gérer le déséquilibre (poids de classes) et choisir le seuil sur la validation
-- [ ] Explicabilité : coefficients de la régression, SHAP pour XGBoost
-- [ ] Tout logger dans MLflow : paramètres, métriques, modèle, matrice de confusion
+- [x] Modèle 1 : TF-IDF (mots + bigrammes) + régression logistique
+- [x] Modèle 2 : XGBoost sur TF-IDF + features construites (nombre de liens, domaines, mots d'urgence, majuscules, montants)
+- [x] Validation croisée 5 plis sur le train, recherche d'hyperparamètres simple
+- [x] Gérer le déséquilibre (poids de classes) et choisir le seuil sur la validation
+- [x] Explicabilité : coefficients de la régression, SHAP pour XGBoost
+- [x] Tout logger dans MLflow : paramètres, métriques, modèle, matrice de confusion
 
 Fini quand : deux runs MLflow comparables, et un premier tableau de résultats sur la validation.
 
