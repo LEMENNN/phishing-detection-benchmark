@@ -23,6 +23,7 @@ data/raw/*
 data/processed/*
 !data/raw/.gitkeep
 !data/processed/.gitkeep
+!data/processed/cleaning_report.json
 
 # Poids de modèles (ils vont sur le Hugging Face Hub)
 models/

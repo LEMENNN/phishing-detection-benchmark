@@ -1,0 +1,12 @@
+{
+  "n_raw": 18650,
+  "n_empty": 19,
+  "n_malformed": 1,
+  "n_exact_duplicates": 1094,
+  "n_normalized_duplicates": 51,
+  "n_similar_duplicates": 969,
+  "n_conflicting_labels": 2,
+  "n_clean": 16514,
+  "n_phishing": 5747,
+  "n_legitimate": 10767
+}
