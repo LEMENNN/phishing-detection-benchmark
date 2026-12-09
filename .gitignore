@@ -26,7 +26,7 @@ data/processed/*
 !data/processed/cleaning_report.json
 
 # Poids de modèles (ils vont sur le Hugging Face Hub)
-models/
+/models/
 *.pt
 *.pth
 *.bin
