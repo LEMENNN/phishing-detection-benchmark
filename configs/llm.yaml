@@ -1,0 +1,12 @@
+# Modèles 4 et 5 : qwen3 via Ollama, zero-shot puis few-shot
+name: llm
+provider: ollama
+model: qwen3:4b
+host: http://localhost:11434
+temperature: 0.0
+modes:
+  - zero_shot
+  - few_shot
+few_shot_examples: 4
+eval_subsample: 500
+output_format: json  # {"label": "phishing" | "legitimate", "confidence": 0..1}

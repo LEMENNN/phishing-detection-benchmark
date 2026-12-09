@@ -1,0 +1,15 @@
+# Modèle 1 : TF-IDF (mots + bigrammes) + régression logistique
+name: logreg
+tfidf:
+  ngram_range: [1, 2]
+  min_df: 2
+  max_features: 100000
+  sublinear_tf: true
+model:
+  C: 1.0
+  class_weight: balanced
+  max_iter: 1000
+cv:
+  folds: 5
+  grid:
+    C: [0.1, 1.0, 10.0]

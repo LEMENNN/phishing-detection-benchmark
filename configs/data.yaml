@@ -1,0 +1,15 @@
+# Données et protocole d'évaluation (à figer avant tout entraînement)
+seed: 42
+dataset:
+  hf_name: zefang-liu/phishing-email-dataset
+  text_column: Email Text
+  label_column: Email Type
+  positive_label: Phishing Email
+paths:
+  raw_dir: data/raw
+  processed_dir: data/processed
+  splits_dir: data/splits
+split:
+  train: 0.70
+  val: 0.15
+  test: 0.15

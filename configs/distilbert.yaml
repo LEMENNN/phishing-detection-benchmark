@@ -1,0 +1,15 @@
+# Modèle 3 : DistilBERT fine-tuné (réglages pour un GPU de 4 Go)
+name: distilbert
+pretrained: distilbert-base-uncased
+max_length: 256
+long_text_strategy: truncate  # truncate | chunk
+training:
+  num_train_epochs: 5
+  per_device_train_batch_size: 8
+  gradient_accumulation_steps: 4
+  learning_rate: 2.0e-5
+  weight_decay: 0.01
+  warmup_ratio: 0.1
+  fp16: true
+  early_stopping_patience: 2
+  metric_for_best_model: f1
