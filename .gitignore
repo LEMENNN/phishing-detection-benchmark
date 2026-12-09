@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+
+# Données : tout est ignoré sauf les index de découpage versionnés
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Poids de modèles (ils vont sur le Hugging Face Hub)
+models/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+*.joblib
+*.pkl
+
+# Suivi d'expériences
+mlruns/
+mlartifacts/
+mlflow.db
+
+# Éditeurs / OS
+.vscode/
+.idea/
+.DS_Store
