@@ -19,11 +19,7 @@ from sklearn.pipeline import Pipeline
 
 from phishbench.config import PROJECT_ROOT, load_config
 from phishbench.data.split import load_split
-from phishbench.evaluation.metrics import (
-    best_f1_threshold,
-    classification_metrics,
-    median_latency_ms,
-)
+from phishbench.evaluation.metrics import validation_report
 from phishbench.evaluation.plots import confusion_matrix_plot, importance_plot
 from phishbench.models.classical import build, feature_names
 
@@ -122,19 +118,16 @@ def train(name: str, data_config: dict[str, Any] | None = None) -> dict[str, Any
         pipeline: Pipeline = search.best_estimator_
         refit_seconds = float(search.refit_time_)
         val_scores = pipeline.predict_proba(x_val)[:, 1]
-        threshold = best_f1_threshold(y_val, val_scores)
-        val_metrics = classification_metrics(y_val, val_scores, threshold)
-        val_default = classification_metrics(y_val, val_scores, 0.5)
-        latency = median_latency_ms(lambda t: pipeline.predict_proba(t), x_val)
-
         metrics = {
-            **{f"val_{k}": v for k, v in val_metrics.items()},
-            "val_f1_at_0.5": val_default["f1"],
-            "val_recall_at_0.5": val_default["recall"],
-            "latency_ms_median": latency,
+            **validation_report(y_val, val_scores, pipeline.predict_proba, x_val),
             "train_seconds": refit_seconds,
             "search_seconds": search_seconds,
         }
+        threshold = metrics["val_threshold"]
+        val_metrics = {
+            k.removeprefix("val_"): v for k, v in metrics.items() if k.startswith("val_")
+        }
+        latency = metrics["latency_ms_median"]
         mlflow.log_metrics(metrics)
 
         figures = out_dir / "figures"
@@ -198,6 +191,12 @@ def train(name: str, data_config: dict[str, Any] | None = None) -> dict[str, Any
     return summary
 
 
+def _cv(summary: dict[str, Any]) -> str:
+    if "cv_f1_mean" not in summary:
+        return "-"
+    return f"{summary['cv_f1_mean']:.4f} ± {summary['cv_f1_std']:.4f}"
+
+
 def write_validation_table(path: Path = PROJECT_ROOT / "reports" / "validation_results.md") -> Path:
     """Tableau des résultats sur la validation, à partir des `models/*/summary.json`."""
     rows = []
@@ -206,7 +205,7 @@ def write_validation_table(path: Path = PROJECT_ROOT / "reports" / "validation_r
         rows.append(
             f"| {s['model']} | {s['val_f1']:.4f} | {s['val_precision']:.4f} | "
             f"{s['val_recall']:.4f} | {s['val_roc_auc']:.4f} | {s['val_pr_auc']:.4f} | "
-            f"{s['cv_f1_mean']:.4f} ± {s['cv_f1_std']:.4f} | {s['threshold']:.3f} | "
+            f"{_cv(s)} | {s['threshold']:.3f} | "
             f"{s['latency_ms_median']:.2f} ms | {s['train_seconds']:.0f} s |"
         )
     header = (

@@ -61,3 +61,25 @@ def median_latency_ms(
         predict([text])
         timings.append(time.perf_counter() - start)
     return float(np.median(timings) * 1000)
+
+
+def validation_report(
+    y_val: Sequence[int],
+    scores: Sequence[float],
+    predict: Callable[[list[str]], Any],
+    texts: Sequence[str],
+) -> dict[str, float]:
+    """Métriques de validation communes à tous les modèles.
+
+    Seuil choisi sur la validation (F1 maximal), métriques à ce seuil et à 0,5, et latence
+    médiane d'une prédiction email par email.
+    """
+    threshold = best_f1_threshold(y_val, scores)
+    at_threshold = classification_metrics(y_val, scores, threshold)
+    at_default = classification_metrics(y_val, scores, 0.5)
+    return {
+        **{f"val_{k}": v for k, v in at_threshold.items()},
+        "val_f1_at_0.5": at_default["f1"],
+        "val_recall_at_0.5": at_default["recall"],
+        "latency_ms_median": median_latency_ms(predict, texts),
+    }
