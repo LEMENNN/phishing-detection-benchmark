@@ -6,7 +6,7 @@
 
 Benchmark de 5 détecteurs de phishing sur les mêmes données : TF-IDF + régression logistique, XGBoost, DistilBERT fine-tuné, et qwen3 en zero-shot et few-shot. On compare la qualité (F1, rappel, ROC-AUC), la latence, le coût et la généralisation à un corpus jamais vu.
 
-> **Statut : en construction (phase 3 sur 7 en cours : fine-tuning de DistilBERT).** Feuille de route : [`docs/ROADMAP.md`](docs/ROADMAP.md).
+> **Statut : en construction (phase 3 sur 7 terminée : fine-tuning de DistilBERT).** Feuille de route : [`docs/ROADMAP.md`](docs/ROADMAP.md).
 
 ## Conclusion
 
@@ -16,14 +16,26 @@ _À venir après l'évaluation sur le test gelé (phase 5)._
 
 ### Validation (provisoire)
 
-Les deux baselines de ML classique sur la validation. Le seuil est choisi sur cette même validation : les scores de référence seront ceux du test gelé, en phase 5. Détail dans [`reports/validation_results.md`](reports/validation_results.md).
+Le seuil de décision est choisi sur la validation elle-même : les scores de référence seront ceux du test gelé, en phase 5. Détail dans [`reports/validation_results.md`](reports/validation_results.md).
 
-| Modèle | F1 | Précision | Rappel | ROC-AUC | F1 CV (5 plis) | Latence / email |
+| Modèle | F1 | F1 au seuil 0,5 | Rappel | ROC-AUC | Latence / email | Entraînement |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| TF-IDF + régression logistique | 0,983 | 0,984 | 0,983 | 0,999 | 0,979 ± 0,004 | 0,9 ms |
-| XGBoost (TF-IDF + 8 features construites) | 0,971 | 0,963 | 0,978 | 0,998 | 0,966 ± 0,006 | 3,6 ms |
+| TF-IDF + régression logistique | 0,983 | 0,981 | 0,983 | 0,999 | ~1 ms (CPU) | 11 s (CPU) |
+| XGBoost (TF-IDF + 8 features construites) | 0,971 | 0,969 | 0,978 | 0,998 | 3,6 ms (CPU) | 87 s (CPU) |
+| DistilBERT fine-tuné, début de l'email | 0,982 | 0,981 | 0,979 | 0,999 | 8,9 ms (GPU) | 7 min (GPU) |
+| DistilBERT fine-tuné, email découpé en morceaux | 0,976 | 0,972 | 0,965 | 0,998 | 10,0 ms (GPU) | 25 min (GPU) |
 
-Sur du texte creux et de grande dimension, un modèle linéaire bat le boosting d'arbres, en étant 4 fois plus rapide à la prédiction et 10 fois plus rapide à l'entraînement.
+CPU : 4 cœurs d'une machine cloud. GPU : RTX 3050 Laptop (4 Go), dont le fine-tuning n'utilise que 1,7 Go. Les latences seront remesurées sur une même machine en phase 5.
+
+- **Un modèle de 66 M de paramètres ne fait pas mieux qu'une régression logistique.** L'écart de F1 (0,001) représente 2 à 3 emails sur 2 477, bien en dessous de l'incertitude de mesure (environ ±0,005). DistilBERT demande pourtant un GPU, est 7 à 10 fois plus lent par email et près de 40 fois plus long à entraîner. Sur ce dataset, les artefacts de source (voir plus bas) rendent la tâche facile pour un modèle de mots.
+- **Un modèle linéaire bat le boosting d'arbres** sur ce texte représenté par des dizaines de milliers de colonnes creuses, en étant plus rapide.
+- **Lire l'email en entier ne sert à rien, et nuit même.** Découper les emails longs en morceaux (jusqu'à 8 de 256 tokens) donne un F1 plus bas pour un entraînement près de 4 fois plus long. Chaque morceau hérite de l'étiquette de son email, alors que la fin d'un email (signature, réponse citée, désabonnement) ne porte souvent aucun signal : le modèle apprend sur des étiquettes bruitées.
+
+| Début de l'email, 3 époques | Email découpé, 5 époques (configuration initiale) |
+| --- | --- |
+| ![Courbes truncate](reports/figures/distilbert-truncate_learning_curves.png) | ![Courbes chunk](reports/figures/distilbert-chunk_learning_curves.png) |
+
+**Sur-apprentissage corrigé.** La première configuration (5 époques, meilleure époque choisie sur le F1 de validation) sur-apprenait dès la 2ᵉ époque : la perte de validation remontait (à droite) et les probabilités saturaient près de 0 ou 1, d'où un seuil choisi à 0,003. Avec 3 époques et une sélection sur la perte de validation, celle-ci baisse à chaque époque (à gauche) et le seuil remonte à 0,04. Le F1 de validation passe de 0,984 à 0,982, dans la marge d'incertitude ; l'ancien chiffre était d'ailleurs flatteur, puisque l'époque avait été choisie sur ce même F1 (résumé archivé dans [`reports/runs/archive/`](reports/runs/archive/)).
 
 ### Final (test gelé)
 
@@ -128,6 +140,7 @@ Le détail est dans [`data/processed/cleaning_report.json`](data/processed/clean
 
 - La classe « phishing » du dataset mélange hameçonnage et spam commercial ; les résultats portent sur cette définition.
 - Les emails légitimes viennent de quelques corpus publics anciens (Enron, Ling-Spam, SpamAssassin) dont le vocabulaire et la mise en forme sont reconnaissables.
+- Les probabilités de DistilBERT restent peu calibrées (seuil optimal à 0,04) : un seuil choisi sur la validation peut mal se transposer à un autre corpus.
 - Le signe des importances SHAP affiché pour XGBoost est l'effet moyen quand la feature est présente : une approximation pour les features continues.
 - Après déduplication, 1,3 % des emails du test partagent encore leurs 300 premiers caractères avec un email du train : variantes d'une même campagne de spam ou newsletters au même en-tête.
 

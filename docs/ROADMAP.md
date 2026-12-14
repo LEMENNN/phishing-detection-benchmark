@@ -104,11 +104,11 @@ Fini quand : deux runs MLflow comparables, et un premier tableau de résultats s
 
 Objectif : un petit modèle spécialisé, entraîné sur ta RTX 3050 (4 Go).
 
-- [ ] Modèle 3 : DistilBERT (\~66 M de paramètres) fine-tuné avec `transformers` (Trainer)
-- [ ] Réglages pour 4 Go : fp16, longueur max 256 tokens, batch 8 avec accumulation de gradient
-- [ ] Early stopping sur le F1 de validation, 3 à 5 époques
-- [ ] Comparer la troncature (début de l'email) avec un découpage en morceaux pour les emails longs
-- [ ] Logger courbes d'apprentissage et métriques dans MLflow
+- [x] Modèle 3 : DistilBERT (\~66 M de paramètres) fine-tuné avec `transformers` (Trainer)
+- [x] Réglages pour 4 Go : fp16, longueur max 256 tokens, batch 8 avec accumulation de gradient
+- [x] Early stopping sur le F1 de validation, 3 à 5 époques (finalement sur la perte de validation, 3 époques : le F1 était trop bruité)
+- [x] Comparer la troncature (début de l'email) avec un découpage en morceaux pour les emails longs
+- [x] Logger courbes d'apprentissage et métriques dans MLflow
 
 Fini quand : le modèle fine-tuné est sauvegardé et évalué sur la validation, avec son temps d'entraînement.
 
