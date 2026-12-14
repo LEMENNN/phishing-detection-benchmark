@@ -55,3 +55,27 @@ def importance_plot(weights: pd.Series, title: str, xlabel: str, path: Path) -> 
     fig.savefig(path, dpi=150)
     plt.close(fig)
     return path
+
+
+def learning_curves_plot(log_history: list[dict], title: str, path: Path) -> Path:
+    """Perte d'entraînement et de validation, et F1 de validation, au fil des époques."""
+    train = [(h["epoch"], h["loss"]) for h in log_history if "loss" in h]
+    evals = [
+        (h["epoch"], h["eval_loss"], h.get("eval_f1")) for h in log_history if "eval_loss" in h
+    ]
+    fig, ax = plt.subplots(figsize=(7, 3.8))
+    if train:
+        ax.plot(*zip(*train, strict=True), color="#9C9C9C", lw=1, label="perte train")
+    if evals:
+        epochs, losses, f1s = zip(*evals, strict=True)
+        ax.plot(epochs, losses, "o-", color=COLORS["legitimate"], label="perte validation")
+        ax2 = ax.twinx()
+        ax2.plot(epochs, f1s, "s--", color=COLORS["phishing"], label="F1 validation")
+        ax2.set_ylabel("F1 validation")
+        ax2.legend(loc="center right")
+    ax.set(xlabel="époque", ylabel="perte", title=title)
+    ax.legend(loc="upper right")
+    fig.tight_layout()
+    fig.savefig(path, dpi=150)
+    plt.close(fig)
+    return path

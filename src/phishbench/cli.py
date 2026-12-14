@@ -44,18 +44,36 @@ def data(
 
 
 @app.command()
-def train(model: str = typer.Option("all", help="logreg, xgboost, distilbert ou all")) -> None:
-    """Entraîne un modèle (ou tous) et enregistre le run dans MLflow."""
+def train(
+    model: str = typer.Option(
+        "all", help="logreg, xgboost, distilbert ou all (modèles classiques)"
+    ),
+    strategy: str = typer.Option(
+        None, help="DistilBERT : truncate ou chunk (défaut : configs/distilbert.yaml)"
+    ),
+    smoke: bool = typer.Option(
+        False, help="DistilBERT : quelques étapes sur un petit échantillon (test sur CPU)."
+    ),
+) -> None:
+    """Entraîne un modèle et enregistre le run dans MLflow.
+
+    `all` entraîne les modèles classiques ; DistilBERT, qui demande un GPU, se lance à part.
+    """
     classical = ["logreg", "xgboost"]
-    if model == "distilbert":
-        _not_implemented("phase 3")
-    if model not in [*classical, "all"]:
+    if model not in [*classical, "distilbert", "all"]:
         raise typer.BadParameter(f"modèle inconnu : {model}")
 
     from phishbench.models import train_classical
 
-    for name in classical if model == "all" else [model]:
-        train_classical.train(name)
+    if model == "distilbert":
+        from phishbench.models import train_transformer
+
+        train_transformer.train(strategy, smoke=smoke)
+        if smoke:
+            return
+    else:
+        for name in classical if model == "all" else [model]:
+            train_classical.train(name)
     typer.echo(f"Tableau écrit dans {train_classical.write_validation_table()}")
 
 
