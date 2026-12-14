@@ -6,7 +6,7 @@
 
 Benchmark de 5 détecteurs de phishing sur les mêmes données : TF-IDF + régression logistique, XGBoost, DistilBERT fine-tuné, et qwen3 en zero-shot et few-shot. On compare la qualité (F1, rappel, ROC-AUC), la latence, le coût et la généralisation à un corpus jamais vu.
 
-> **Statut : en construction (phase 2 sur 7 terminée : baselines de ML classique).** Feuille de route : [`docs/ROADMAP.md`](docs/ROADMAP.md).
+> **Statut : en construction (phase 3 sur 7 en cours : fine-tuning de DistilBERT).** Feuille de route : [`docs/ROADMAP.md`](docs/ROADMAP.md).
 
 ## Conclusion
 
@@ -57,6 +57,21 @@ Prérequis : [uv](https://docs.astral.sh/uv/) et `make`.
 make install
 make data && make train && make eval
 ```
+
+Sans `make` (Windows), chaque cible correspond à une commande `uv run phishbench ...` : voir le [`Makefile`](Makefile).
+
+### Fine-tuning de DistilBERT (GPU)
+
+Le fine-tuning demande un GPU NVIDIA : il a été conçu pour une RTX 3050 de 4 Go. Sous Windows, `uv` installe PyTorch avec CUDA 12.6 ; sous Linux, la version CPU (modifier `[tool.uv.sources]` dans `pyproject.toml` pour un GPU sous Linux).
+
+```bash
+uv sync --extra transformer
+uv run phishbench data
+uv run phishbench train --model distilbert --strategy truncate
+uv run phishbench train --model distilbert --strategy chunk
+```
+
+`--smoke` lance quelques étapes sur 256 emails, pour vérifier l'installation en deux minutes, même sur CPU.
 
 Autres commandes : `make help`. Les expériences sont suivies dans MLflow (`make mlflow`, puis http://127.0.0.1:5000) :
 
