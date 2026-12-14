@@ -1,0 +1,28 @@
+{
+  "model": "distilbert-chunk",
+  "best_params": {
+    "strategy": "chunk",
+    "max_length": 256
+  },
+  "threshold": 0.9997262358665466,
+  "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "val_f1": 0.9759530791788856,
+  "val_precision": 0.9869513641755635,
+  "val_recall": 0.9651972157772621,
+  "val_roc_auc": 0.9982781780437171,
+  "val_pr_auc": 0.99667446898218,
+  "val_threshold": 0.9997262358665466,
+  "val_tp": 832,
+  "val_fp": 11,
+  "val_fn": 30,
+  "val_tn": 1604,
+  "val_f1_at_0.5": 0.972079772079772,
+  "val_recall_at_0.5": 0.9895591647331786,
+  "latency_ms_median": 10.012349999669823,
+  "train_seconds": 1504.1325158,
+  "train_sequences": 24787,
+  "epochs_run": 5.0,
+  "gpu_peak_memory_gb": 1.661115392,
+  "mlflow_run_id": "577d8265fd10427a91ea01c81de7c48d",
+  "note": "5 époques, meilleure époque choisie sur le F1 de validation (configuration initiale)"
+}
