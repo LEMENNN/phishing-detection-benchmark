@@ -21,11 +21,11 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-# Phase 3 : fine-tuning (installer PyTorch CUDA selon le GPU, voir README)
+# Phase 3 : fine-tuning. PyTorch CUDA 12.6 sous Windows, CPU sous Linux (voir [tool.uv.sources])
 transformer = [
     "accelerate>=1.0",
-    "torch>=2.4",
-    "transformers>=4.46",
+    "torch>=2.6",
+    "transformers>=4.50",
 ]
 # Phase 4 : LLM locaux via Ollama
 llm = ["ollama>=0.4"]
@@ -50,6 +50,24 @@ dev = [
     "pytest-cov>=6.0",
     "ruff>=0.8",
 ]
+
+# PyTorch ne publie ses builds CUDA que sur son propre index. Windows (RTX 3050 du projet) :
+# CUDA 12.6 ; Linux : CPU (CI et sessions cloud sans GPU). macOS : PyPI.
+[tool.uv.sources]
+torch = [
+    { index = "pytorch-cu126", marker = "sys_platform == 'win32'" },
+    { index = "pytorch-cpu", marker = "sys_platform == 'linux'" },
+]
+
+[[tool.uv.index]]
+name = "pytorch-cu126"
+url = "https://download.pytorch.org/whl/cu126"
+explicit = true
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
 
 [build-system]
 requires = ["hatchling"]
