@@ -2,14 +2,25 @@
 name: distilbert
 pretrained: distilbert-base-uncased
 max_length: 256
-long_text_strategy: truncate  # truncate | chunk
+# truncate : seul le début de l'email (256 tokens) est lu.
+# chunk : l'email est découpé en morceaux de 256 tokens qui se chevauchent ; chaque morceau est
+# un exemple d'entraînement, et le score d'un email est le max des scores de ses morceaux.
+strategy: truncate
+chunk:
+  stride: 32          # tokens communs entre deux morceaux consécutifs
+  max_chunks: 8       # au-delà, la fin des emails très longs est ignorée
+  aggregation: max    # max | mean
 training:
   num_train_epochs: 5
   per_device_train_batch_size: 8
-  gradient_accumulation_steps: 4
+  per_device_eval_batch_size: 32
+  gradient_accumulation_steps: 4   # batch effectif de 32
   learning_rate: 2.0e-5
   weight_decay: 0.01
-  warmup_ratio: 0.1
-  fp16: true
+  warmup_steps: 0.1                # proportion des étapes d'entraînement
+  fp16: auto                       # activé seulement si un GPU CUDA est disponible
   early_stopping_patience: 2
   metric_for_best_model: f1
+  dataloader_num_workers: 0        # 0 : nécessaire sous Windows
+inference:
+  batch_size: 32
