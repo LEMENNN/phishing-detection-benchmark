@@ -216,7 +216,7 @@ def build_trainer(
         logging_strategy="steps",
         logging_steps=logging_steps,
         load_best_model_at_end=True,
-        greater_is_better=True,
+        greater_is_better=not params["metric_for_best_model"].endswith("loss"),
         save_total_limit=1,
         save_only_model=True,
         report_to=["mlflow"],
@@ -285,7 +285,7 @@ def train_and_save(
         "train_seconds": train_seconds,
         "train_sequences": n_sequences,
         "epochs_run": float(trainer.state.epoch or 0),
-        "best_epoch_f1": float(trainer.state.best_metric or 0),
+        "best_metric": float(trainer.state.best_metric or 0),
         "device": torch.cuda.get_device_name(0) if torch.cuda.is_available() else "cpu",
         "gpu_peak_memory_gb": (
             torch.cuda.max_memory_allocated() / 1e9 if torch.cuda.is_available() else 0.0

@@ -11,7 +11,8 @@ chunk:
   max_chunks: 8       # au-delà, la fin des emails très longs est ignorée
   aggregation: max    # max | mean
 training:
-  num_train_epochs: 5
+  # 3 époques : la perte de validation est au plus bas dès l'époque 1, le modèle sur-apprend ensuite
+  num_train_epochs: 3
   per_device_train_batch_size: 8
   per_device_eval_batch_size: 32
   gradient_accumulation_steps: 4   # batch effectif de 32
@@ -19,8 +20,10 @@ training:
   weight_decay: 0.01
   warmup_steps: 0.1                # proportion des étapes d'entraînement
   fp16: auto                       # activé seulement si un GPU CUDA est disponible
-  early_stopping_patience: 2
-  metric_for_best_model: f1
+  early_stopping_patience: 1
+  # Perte de validation plutôt que F1 : plus stable d'une époque à l'autre, et elle garde le
+  # modèle le mieux calibré (le F1 au seuil 0,5 oscillait de 0,965 à 0,983 entre époques).
+  metric_for_best_model: eval_loss
   dataloader_num_workers: 0        # 0 : nécessaire sous Windows
 inference:
   batch_size: 32
