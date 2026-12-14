@@ -16,7 +16,13 @@ from phishbench.config import PROJECT_ROOT, load_config
 from phishbench.data.split import load_split
 from phishbench.evaluation.metrics import validation_report
 from phishbench.evaluation.plots import confusion_matrix_plot, learning_curves_plot
-from phishbench.models.train_classical import EXPERIMENT, MODELS_DIR, TRACKING_URI, _flatten
+from phishbench.models.train_classical import (
+    EXPERIMENT,
+    MODELS_DIR,
+    TRACKING_URI,
+    _flatten,
+    save_run_summary,
+)
 
 logger = logging.getLogger(__name__)
 
@@ -116,6 +122,8 @@ def train(strategy: str | None = None, smoke: bool = False) -> dict[str, Any]:
                 figures / "learning_curves.png", REPORT_FIGURES / f"{name}_learning_curves.png"
             )
         (out_dir / "summary.json").write_text(json.dumps(summary, indent=2, default=str))
+        if not smoke:
+            save_run_summary(summary)
         (out_dir / "log_history.json").write_text(json.dumps(info["log_history"], indent=2))
         mlflow.log_artifact(str(out_dir / "summary.json"))
         logger.info(

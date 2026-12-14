@@ -26,6 +26,9 @@ from phishbench.models.classical import build, feature_names
 logger = logging.getLogger(__name__)
 
 MODELS_DIR = PROJECT_ROOT / "models"
+# Résumés versionnés dans Git : le tableau reste complet même quand les modèles sont
+# entraînés sur des machines différentes (baselines sur CPU, DistilBERT sur GPU).
+RUNS_DIR = PROJECT_ROOT / "reports" / "runs"
 TRACKING_URI = f"sqlite:///{PROJECT_ROOT / 'mlflow.db'}"
 EXPERIMENT = "phishing-detection"
 
@@ -167,6 +170,7 @@ def train(name: str, data_config: dict[str, Any] | None = None) -> dict[str, Any
             "mlflow_run_id": mlflow.active_run().info.run_id,
         }
         (out_dir / "summary.json").write_text(json.dumps(summary, indent=2, default=str))
+        save_run_summary(summary)
         mlflow.log_artifact(str(out_dir / "summary.json"))
         # cloudpickle : le format skops par défaut met plusieurs minutes sur un vocabulaire
         # TF-IDF de 100 000 entrées. Dépendances explicites pour éviter leur inférence.
@@ -191,6 +195,14 @@ def train(name: str, data_config: dict[str, Any] | None = None) -> dict[str, Any
     return summary
 
 
+def save_run_summary(summary: dict[str, Any]) -> Path:
+    """Écrit le résumé d'un run dans `reports/runs/<modèle>.json` (versionné)."""
+    RUNS_DIR.mkdir(parents=True, exist_ok=True)
+    path = RUNS_DIR / f"{summary['model']}.json"
+    path.write_text(json.dumps(summary, indent=2, default=str) + "\n", encoding="utf-8")
+    return path
+
+
 def _cv(summary: dict[str, Any]) -> str:
     if "cv_f1_mean" not in summary:
         return "-"
@@ -198,9 +210,9 @@ def _cv(summary: dict[str, Any]) -> str:
 
 
 def write_validation_table(path: Path = PROJECT_ROOT / "reports" / "validation_results.md") -> Path:
-    """Tableau des résultats sur la validation, à partir des `models/*/summary.json`."""
+    """Tableau des résultats sur la validation, à partir des résumés de `reports/runs/`."""
     rows = []
-    for summary_path in sorted(MODELS_DIR.glob("*/summary.json")):
+    for summary_path in sorted(RUNS_DIR.glob("*.json")):
         s = json.loads(summary_path.read_text())
         rows.append(
             f"| {s['model']} | {s['val_f1']:.4f} | {s['val_precision']:.4f} | "

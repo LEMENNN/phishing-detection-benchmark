@@ -1,0 +1,32 @@
+{
+  "model": "xgboost",
+  "best_params": {
+    "model__max_depth": 4,
+    "model__n_estimators": 600
+  },
+  "threshold": 0.554147481918335,
+  "cv_f1_mean": 0.9656293021881017,
+  "cv_f1_std": 0.00619071475339591,
+  "cv_recall_mean": 0.9778749111584932,
+  "cv_recall_std": 0.007602192428023124,
+  "cv_precision_mean": 0.9537036321591316,
+  "cv_precision_std": 0.006027162228577529,
+  "cv_roc_auc_mean": 0.9969650206805533,
+  "cv_roc_auc_std": 0.0008551951261231074,
+  "val_f1": 0.9706390328151986,
+  "val_precision": 0.9634285714285714,
+  "val_recall": 0.9779582366589327,
+  "val_roc_auc": 0.9975232198142414,
+  "val_pr_auc": 0.9956213782913061,
+  "val_threshold": 0.554147481918335,
+  "val_tp": 843,
+  "val_fp": 32,
+  "val_fn": 19,
+  "val_tn": 1583,
+  "val_f1_at_0.5": 0.9685174585002863,
+  "val_recall_at_0.5": 0.9814385150812065,
+  "latency_ms_median": 3.6229185002412123,
+  "train_seconds": 86.73292112350464,
+  "search_seconds": 2143.698778578,
+  "mlflow_run_id": "ef52d33c0e474a5c8c3d40416718cb90"
+}

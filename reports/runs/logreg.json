@@ -1,0 +1,31 @@
+{
+  "model": "logreg",
+  "best_params": {
+    "model__C": 1000.0
+  },
+  "threshold": 0.557621419429779,
+  "cv_f1_mean": 0.9785201218908334,
+  "cv_f1_std": 0.004137695230292187,
+  "cv_recall_mean": 0.980115880226198,
+  "cv_recall_std": 0.007735122373066378,
+  "cv_precision_mean": 0.9769609266897387,
+  "cv_precision_std": 0.002247026614396532,
+  "cv_roc_auc_mean": 0.9984991523791924,
+  "cv_roc_auc_std": 0.0002610946327160435,
+  "val_f1": 0.9831688914683692,
+  "val_precision": 0.983739837398374,
+  "val_recall": 0.9825986078886311,
+  "val_roc_auc": 0.9986732560895892,
+  "val_pr_auc": 0.9972567527451446,
+  "val_threshold": 0.557621419429779,
+  "val_tp": 847,
+  "val_fp": 14,
+  "val_fn": 15,
+  "val_tn": 1601,
+  "val_f1_at_0.5": 0.9814814814814815,
+  "val_recall_at_0.5": 0.9837587006960556,
+  "latency_ms_median": 1.2572024999712994,
+  "train_seconds": 11.480185270309448,
+  "search_seconds": 72.8319066900001,
+  "mlflow_run_id": "63059b18971944fbb8e611007553e5fc"
+}
