@@ -1,0 +1,27 @@
+{
+  "model": "distilbert-truncate",
+  "best_params": {
+    "strategy": "truncate",
+    "max_length": 256
+  },
+  "threshold": 0.03919513151049614,
+  "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "val_f1": 0.9819662594531704,
+  "val_precision": 0.9848308051341891,
+  "val_recall": 0.9791183294663574,
+  "val_roc_auc": 0.9985838247864782,
+  "val_pr_auc": 0.9978972263024142,
+  "val_threshold": 0.03919513151049614,
+  "val_tp": 844,
+  "val_fp": 13,
+  "val_fn": 18,
+  "val_tn": 1602,
+  "val_f1_at_0.5": 0.9806451612903225,
+  "val_recall_at_0.5": 0.9698375870069605,
+  "latency_ms_median": 8.869199999026023,
+  "train_seconds": 409.3725897000004,
+  "train_sequences": 11559,
+  "epochs_run": 3.0,
+  "gpu_peak_memory_gb": 1.660460032,
+  "mlflow_run_id": "815f589806d24b2099df0826c6722827"
+}
