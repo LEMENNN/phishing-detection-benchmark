@@ -1,0 +1,28 @@
+{
+  "model": "distilbert-truncate",
+  "best_params": {
+    "strategy": "truncate",
+    "max_length": 256
+  },
+  "threshold": 0.003305078949779272,
+  "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "val_f1": 0.9843840370156159,
+  "val_precision": 0.9815455594002307,
+  "val_recall": 0.9872389791183295,
+  "val_roc_auc": 0.9989692054621335,
+  "val_pr_auc": 0.9983005911622396,
+  "val_threshold": 0.003305078949779272,
+  "val_tp": 851,
+  "val_fp": 16,
+  "val_fn": 11,
+  "val_tn": 1599,
+  "val_f1_at_0.5": 0.9824355971896955,
+  "val_recall_at_0.5": 0.9733178654292344,
+  "latency_ms_median": 8.715900001334376,
+  "train_seconds": 702.5253969999976,
+  "train_sequences": 11559,
+  "epochs_run": 5.0,
+  "gpu_peak_memory_gb": 1.660460032,
+  "mlflow_run_id": "f316b6179d8a43d38cf943208c0c0a7e",
+  "note": "Première version : 5 époques, meilleure époque choisie sur le F1 de validation. Remplacée par la sélection sur la perte de validation (3 époques)."
+}
