@@ -1,12 +1,36 @@
 # Modèles 4 et 5 : qwen3 via Ollama, zero-shot puis few-shot
 name: llm
-provider: ollama
-model: qwen3:4b
 host: http://localhost:11434
-temperature: 0.0
-modes:
-  - zero_shot
-  - few_shot
-few_shot_examples: 4
-eval_subsample: 500
-output_format: json  # {"label": "phishing" | "legitimate", "confidence": 0..1}
+model: qwen3:4b
+options:
+  temperature: 0.0
+  seed: 42
+  num_ctx: 4096
+  num_predict: 64          # la réponse attendue est un petit JSON
+think: false               # coupe le mode « réflexion » de qwen3, des dizaines de fois plus lent
+max_email_chars: 3000      # ~750 tokens : le début de l'email, comme DistilBERT
+retries: 1                 # nouvel essai si la réponse n'est pas un JSON valide
+
+# Deux définitions de la classe positive : l'EDA a montré que la classe « phishing » du
+# dataset est surtout du spam commercial.
+definitions:
+  strict: >-
+    Phishing: an email that tries to trick the recipient into revealing credentials,
+    personal or financial information, clicking a malicious link, opening a malicious
+    attachment or sending money, typically by impersonating a trusted person or organization.
+    Spam advertising and newsletters are NOT phishing.
+  broad: >-
+    Malicious or unwanted: any unsolicited email that is phishing, a scam, fraud or commercial
+    spam (unsolicited advertising for drugs, software, loans, products or services). Normal
+    personal or professional correspondence and mailing-list discussions are legitimate.
+
+few_shot:
+  n_per_class: 2           # 4 exemples au total, tirés du train
+  min_words: 40
+  max_words: 150
+  max_chars: 800
+
+# Sous-échantillon commun pour comparer les 5 modèles sans ouvrir le test (gelé jusqu'à la phase 5)
+subsample:
+  split: val
+  size: 500
