@@ -6,7 +6,7 @@
 
 Benchmark de 5 détecteurs de phishing sur les mêmes données : TF-IDF + régression logistique, XGBoost, DistilBERT fine-tuné, et qwen3 en zero-shot et few-shot. On compare la qualité (F1, rappel, ROC-AUC), la latence, le coût et la généralisation à un corpus jamais vu.
 
-> **Statut : en construction (phase 3 sur 7 terminée : fine-tuning de DistilBERT).** Feuille de route : [`docs/ROADMAP.md`](docs/ROADMAP.md).
+> **Statut : en construction (phase 4 sur 7 en cours : LLM en zero-shot et few-shot).** Feuille de route : [`docs/ROADMAP.md`](docs/ROADMAP.md).
 
 ## Conclusion
 
@@ -84,6 +84,18 @@ uv run phishbench train --model distilbert --strategy chunk
 ```
 
 `--smoke` lance quelques étapes sur 256 emails, pour vérifier l'installation en deux minutes, même sur CPU.
+
+### LLM en zero-shot et few-shot (Ollama)
+
+qwen3 (4B) tourne en local avec [Ollama](https://ollama.com/download), sur 500 emails de la validation communs à tous les modèles (le test reste gelé jusqu'à la phase 5). Quatre variantes : deux définitions de la classe positive (`strict` : hameçonnage au sens strict ; `broad` : tout email malveillant ou indésirable, comme les étiquettes du dataset), chacune en zero-shot et avec 4 exemples tirés du train. La réponse est contrainte par un schéma JSON (`label`, `confidence`), et l'email est traité comme une donnée non fiable : il est placé entre balises et le modèle a pour consigne d'ignorer les instructions qu'il contient, une défense contre l'injection de prompt.
+
+```bash
+ollama pull qwen3:4b
+uv sync --extra llm
+uv run phishbench llm --definition strict --mode zero --limit 10
+make llm
+uv run phishbench compare --model distilbert-truncate
+```
 
 Autres commandes : `make help`. Les expériences sont suivies dans MLflow (`make mlflow`, puis http://127.0.0.1:5000) :
 
