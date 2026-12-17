@@ -35,7 +35,6 @@ from phishbench.models.chunking import aggregate_chunk_scores
 logger = logging.getLogger(__name__)
 
 os.environ.setdefault("TOKENIZERS_PARALLELISM", "false")
-os.environ.setdefault("MLFLOW_DISABLE_TELEMETRY", "true")
 LABELS = {0: "legitimate", 1: "phishing"}
 
 

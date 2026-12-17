@@ -94,6 +94,10 @@ select = [
     "RUF", # règles ruff
 ]
 
+[tool.ruff.lint.flake8-bugbear]
+# Idiome de Typer : les options de la CLI sont déclarées comme valeurs par défaut
+extend-immutable-calls = ["typer.Option", "typer.Argument"]
+
 [tool.ruff.lint.per-file-ignores]
 "notebooks/*" = ["E501"]
 
