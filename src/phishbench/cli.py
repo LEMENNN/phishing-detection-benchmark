@@ -78,6 +78,36 @@ def train(
 
 
 @app.command()
+def llm(
+    definition: str = typer.Option("strict", help="strict (phishing au sens strict) ou broad"),
+    mode: str = typer.Option("zero", help="zero (zero-shot) ou few (4 exemples)"),
+    limit: int = typer.Option(None, help="Ne traite que N emails (test rapide, non versionné)."),
+) -> None:
+    """Classe les 500 emails communs de la validation avec qwen3 via Ollama."""
+    from phishbench.evaluation.subsample import write_comparison_table
+    from phishbench.models import run_llm
+
+    run_llm.run(definition, mode, limit=limit)
+    if not limit:
+        typer.echo(f"Tableau écrit dans {write_comparison_table()}")
+
+
+@app.command()
+def compare(
+    model: list[str] = typer.Option(
+        None, help="Modèles entraînés à scorer sur les 500 emails communs (répétable)."
+    ),
+) -> None:
+    """Score des modèles entraînés sur le sous-échantillon commun, puis tableau comparatif."""
+    from phishbench.evaluation.subsample import write_comparison_table
+    from phishbench.models import predict_subsample
+
+    for name in model or []:
+        predict_subsample.predict(name)
+    typer.echo(f"Tableau écrit dans {write_comparison_table()}")
+
+
+@app.command()
 def evaluate() -> None:
     """Évalue les modèles et génère `reports/results.md`."""
     _not_implemented("phase 5")

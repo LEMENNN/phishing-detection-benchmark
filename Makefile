@@ -1,5 +1,5 @@
 .DEFAULT_GOAL := help
-.PHONY: help install lint format test data train eval mlflow clean
+.PHONY: help install lint format test data train llm compare eval mlflow clean
 
 help: ## Affiche cette aide
 	@grep -E '^[a-zA-Z_-]+:.*?## ' $(MAKEFILE_LIST) | awk 'BEGIN {FS = ":.*?## "}; {printf "  \033[36m%-10s\033[0m %s\n", $$1, $$2}'
@@ -24,6 +24,15 @@ data: ## Télécharge, nettoie et découpe les données
 
 train: ## Entraîne les modèles
 	uv run phishbench train
+
+llm: ## Évalue qwen3 (Ollama) : 2 définitions x zero/few-shot sur 500 emails de validation
+	uv run phishbench llm --definition strict --mode zero
+	uv run phishbench llm --definition strict --mode few
+	uv run phishbench llm --definition broad --mode zero
+	uv run phishbench llm --definition broad --mode few
+
+compare: ## Tableau des modèles sur les 500 emails communs (reports/val500_results.md)
+	uv run phishbench compare
 
 eval: ## Évalue les modèles et génère reports/results.md
 	uv run phishbench evaluate
