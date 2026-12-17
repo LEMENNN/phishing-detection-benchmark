@@ -1,0 +1,6 @@
+# Estimation du coût d'inférence local : énergie consommée pour 1 000 emails.
+# Ordres de grandeur, à ajuster à la machine ; les chiffres publiés citent ces hypothèses.
+price_eur_per_kwh: 0.25
+power_watts:
+  cpu: 30        # processeur de portable sous charge
+  gpu: 80        # RTX 3050 Laptop (TGP 35-80 W) + reste de la machine
