@@ -1,0 +1,2001 @@
+email_id,label,score,llm_label,valid,seconds,raw
+020e17a71783bcf4,1,0.95,phishing,True,3.5251,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+0238f100625e5a42,0,0.95,phishing,True,0.9323,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+038054d5e6950628,0,0.95,phishing,True,1.3563,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+0477ad822b694466,1,0.95,phishing,True,1.4652,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+04ca5090c25f4eb8,0,0.050000000000000044,legitimate,True,1.0607,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+051817874ebb26c8,0,0.95,phishing,True,1.1715,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+051d77b100e52790,0,0.050000000000000044,legitimate,True,1.1421,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+051e8cf622f4b384,1,0.95,phishing,True,1.167,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+05df2de01f66b996,1,0.95,phishing,True,0.9144,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+07b9daf6ff627d9e,0,0.050000000000000044,legitimate,True,1.0763,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+0826946515bbdb90,0,0.050000000000000044,legitimate,True,1.4882,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+08970c2b6451cd2b,1,0.95,phishing,True,1.0801,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+08ef81af9593094d,1,0.95,phishing,True,1.0212,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+09798570b43aeedd,0,0.050000000000000044,legitimate,True,1.0641,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+0a26fd65e3b959fd,1,0.050000000000000044,legitimate,True,0.9634,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+0a3d32ebcf69366f,0,0.95,phishing,True,1.1073,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+0b3e2a015ca5ae2e,0,0.050000000000000044,legitimate,True,0.9348,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+0c0f04a8e28f1647,0,0.050000000000000044,legitimate,True,0.9586,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+0c3695abcab2b06e,1,0.95,phishing,True,1.1155,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+0cb5dfd0c3d2e85c,1,0.95,phishing,True,1.5098,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+0ced9515f9c989a8,0,0.050000000000000044,legitimate,True,1.1453,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+0d1233294c6dd9fe,0,0.95,phishing,True,0.9968,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+0d59e32fb8f1292a,0,0.050000000000000044,legitimate,True,1.5942,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+0db529dcae91b6db,0,0.050000000000000044,legitimate,True,1.0817,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+0de2801c5321842b,0,0.050000000000000044,legitimate,True,1.4266,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+0e0105c0036825aa,1,0.95,phishing,True,1.0464,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+0e15fa5b96d74903,1,0.95,phishing,True,1.0117,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+0e4b5ea5ffe871a8,0,0.95,phishing,True,0.9341,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+0e6d475f6f7a18db,1,0.95,phishing,True,1.5333,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+0ec0a5caf7fa26fa,0,0.95,phishing,True,1.0015,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+0ecacc9b61b9c2fb,0,0.050000000000000044,legitimate,True,1.5241,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+10262d43d16951ff,1,0.95,phishing,True,1.3771,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+103ecb972eeff7fd,1,0.95,phishing,True,1.0078,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+10b3289fb4459ab6,1,0.95,phishing,True,1.1248,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+118b4bf68253207b,0,0.050000000000000044,legitimate,True,1.0652,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+118d18368970a7b7,0,0.050000000000000044,legitimate,True,1.1913,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+118d5e9d062319c4,0,0.95,phishing,True,1.001,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+11df718a7fad302e,1,0.95,phishing,True,0.945,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+12091f88a268f821,1,0.95,phishing,True,1.4284,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+121c1ef2964c845b,0,0.050000000000000044,legitimate,True,1.0325,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+1266925031834c9e,0,0.95,phishing,True,0.9732,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+13e048404211aab0,0,0.95,phishing,True,1.0795,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+14aea6f6d0ee16bc,0,0.95,phishing,True,0.9679,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+14e55b9b42f82423,0,0.050000000000000044,legitimate,True,0.9079,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+153a03672c5cf5d0,0,0.95,phishing,True,1.3717,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+15f0d1c4c79a9760,1,0.95,phishing,True,1.2251,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+1688274e61aff46c,1,0.95,phishing,True,0.9653,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+16bd024f105707c5,0,0.050000000000000044,legitimate,True,1.0688,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+17d84cda0df8dbbb,0,0.050000000000000044,legitimate,True,0.9571,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+180966afe4796cdf,1,0.95,phishing,True,0.9439,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+184588e637427ca0,1,0.95,phishing,True,1.3622,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+1858e428fffd1c55,1,0.95,phishing,True,1.0116,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+1860d9992f6512bf,1,0.95,phishing,True,0.9692,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+186d9f5cf7a4104f,1,0.95,phishing,True,1.4395,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+1b314637ea913695,0,0.050000000000000044,legitimate,True,1.5384,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+1b77c88ac72f29c8,0,0.050000000000000044,legitimate,True,1.4585,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+1bf2e312415b75a1,0,0.95,phishing,True,0.9524,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+1c03675bdb1266f1,1,0.95,phishing,True,1.061,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+1c2e55d394555f9b,0,0.050000000000000044,legitimate,True,1.1695,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+1c5449fd33baa04b,1,0.95,phishing,True,1.0793,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+1cd72159c64cef70,0,0.050000000000000044,legitimate,True,1.0654,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+1d84bf53ef0ab227,0,0.95,phishing,True,2.0456,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+1ef15e8806bda732,1,0.95,phishing,True,1.0945,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+1f3c5af478acc665,0,0.050000000000000044,legitimate,True,1.7144,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+1f8774968e8a9e85,0,0.050000000000000044,legitimate,True,1.0352,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+20273ace070a3e4a,1,0.95,phishing,True,0.9594,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+20b24dd87af622e4,1,0.95,phishing,True,1.004,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+20d4d3789c25ecfd,0,0.050000000000000044,legitimate,True,1.0187,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+217292e6299e5648,1,0.95,phishing,True,1.061,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+219c1c026fd476d1,1,0.95,phishing,True,1.2462,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+21e17124ebf7e79a,1,0.95,phishing,True,0.9503,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+2272c2247ad5e926,0,0.85,phishing,True,0.8958,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.85
+}"
+22e9a3218626d362,0,0.050000000000000044,legitimate,True,1.4131,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+23c6eec8997071ba,0,0.95,phishing,True,1.2139,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+23ffe3bc61c53fbb,1,0.95,phishing,True,1.0322,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+25b248c6ae17966f,1,0.95,phishing,True,1.0912,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+25e287ce37e990e9,0,0.95,phishing,True,1.2399,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+26222aa06cf0428c,0,0.050000000000000044,legitimate,True,1.2194,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+27b4d642b0943091,0,0.050000000000000044,legitimate,True,0.9669,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+28702a329578e6dd,0,0.95,phishing,True,1.5893,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+2895deb2e22e66ba,0,0.050000000000000044,legitimate,True,1.4335,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+28af858332dabf68,0,0.050000000000000044,legitimate,True,1.0225,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+29404197a0366101,0,0.050000000000000044,legitimate,True,1.5559,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+29f7d7ccee120353,0,0.95,phishing,True,1.0378,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+2a748bc9aa6a0180,1,0.95,phishing,True,1.095,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+2a95337e6cf216eb,0,0.050000000000000044,legitimate,True,1.0368,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+2b7861d454cbc9b4,0,0.050000000000000044,legitimate,True,1.0693,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+2baa67bb1b565ff6,0,0.95,phishing,True,1.152,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+2c0298fa12a8d769,1,0.95,phishing,True,1.1774,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+2c458f26fd6d01bf,0,0.050000000000000044,legitimate,True,1.0856,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+2c7031744bf54414,0,0.95,phishing,True,0.9125,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+2c93791100386424,0,0.050000000000000044,legitimate,True,0.9345,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+2cc0bf5a113d692b,0,0.95,phishing,True,0.9836,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+2cd053b37fe44415,0,0.95,phishing,True,1.0223,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+2d02f5ecaee75d30,1,0.95,phishing,True,1.1269,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+2d6c9522581c4754,1,0.95,phishing,True,1.0361,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+2de99165b63025ab,1,0.95,phishing,True,1.1163,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+2e31be7e4365600f,0,0.050000000000000044,legitimate,True,0.9684,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+2e4173b9cbbfece5,1,0.95,phishing,True,0.9358,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+2e47c8a310914fe9,0,0.050000000000000044,legitimate,True,1.0157,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+2efc8efbb2bb6267,0,0.050000000000000044,legitimate,True,1.0456,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+2f015582b774583b,1,0.95,phishing,True,1.4688,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+2f2a4ff1f1ab25de,0,0.050000000000000044,legitimate,True,1.5663,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+2f57b504cf461758,0,0.050000000000000044,legitimate,True,1.018,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+2f997ddc82bee11f,0,0.050000000000000044,legitimate,True,1.4305,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+2fda50c485da257e,1,0.95,phishing,True,1.4242,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+2ffa23a31999d7d6,0,0.050000000000000044,legitimate,True,0.9833,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+30572c7f8246c4d9,0,0.050000000000000044,legitimate,True,1.4714,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+30fe3eeabbefaf06,0,0.95,phishing,True,1.0314,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+314cbd819aa19e72,1,0.95,phishing,True,1.0961,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+31705ad630b3f63c,1,0.95,phishing,True,0.9465,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+321553781260cb50,0,0.95,phishing,True,1.0682,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+32fb41c9d2a21207,0,0.050000000000000044,legitimate,True,1.1213,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+335bccbe32e510f9,0,0.95,phishing,True,1.0251,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+341283887ff69f96,1,0.95,phishing,True,1.5635,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+347f8836d74deb7f,0,0.050000000000000044,legitimate,True,1.2842,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+354029b9b561a4e4,0,0.050000000000000044,legitimate,True,1.0644,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+357345e8893fa686,0,0.050000000000000044,legitimate,True,1.0393,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+35a64f8f4c7f8ccd,1,0.95,phishing,True,1.1437,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+364d3ba47d3795e3,0,0.050000000000000044,legitimate,True,1.4271,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+36a43ddbe53cff09,0,0.95,phishing,True,1.4696,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+36c3817fc7775e1c,0,0.050000000000000044,legitimate,True,1.3663,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+387c637e3740469d,1,0.95,phishing,True,0.9622,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+38a9eab342b113ef,0,0.050000000000000044,legitimate,True,1.3871,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+38fd54f7c688f492,0,0.95,phishing,True,1.1045,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+3901c9ea3cdbe7bd,0,0.050000000000000044,legitimate,True,1.4359,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+3a202b830da0964e,0,0.050000000000000044,legitimate,True,1.0355,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+3a484dbb234484da,1,0.95,phishing,True,0.9739,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+3a4d9ebd328c38ed,0,0.050000000000000044,legitimate,True,1.5465,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+3b93c1a2f815c105,0,0.050000000000000044,legitimate,True,1.6985,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+3bb392590d76bd54,0,0.95,phishing,True,1.1136,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+3c6bc767faeda753,0,0.95,phishing,True,0.9487,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+3d035caab829a0fb,1,0.95,phishing,True,1.0211,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+3d7a391c22845dfe,1,0.95,phishing,True,1.0603,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+3d8233a9428d1ba4,1,0.95,phishing,True,1.3576,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+3ec44f42ced88274,1,0.95,phishing,True,1.059,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+3ed8814ac06ce14d,0,0.050000000000000044,legitimate,True,1.1464,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+3edd0ca712ec860c,1,0.95,phishing,True,0.993,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+4046319c6d92cde5,1,0.95,phishing,True,0.9357,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+407d152ef4af7989,0,0.95,phishing,True,1.4849,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+40bedf52149cc042,0,0.050000000000000044,legitimate,True,1.131,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+41579416ee7dd892,0,0.95,phishing,True,0.9947,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+416076444905f2c4,0,0.050000000000000044,legitimate,True,1.1465,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+4187ecc5a639def5,1,0.95,phishing,True,1.624,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+41e4462d72c5bd8e,0,0.050000000000000044,legitimate,True,1.101,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+41faa931a3033eed,0,0.050000000000000044,legitimate,True,1.1665,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+427748091a7a5788,0,0.050000000000000044,legitimate,True,1.4551,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+42c527e0d4efe7f7,0,0.95,phishing,True,0.9374,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+42c757e6f452045a,1,0.95,phishing,True,1.5143,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+431dcaa163d49b97,0,0.050000000000000044,legitimate,True,1.2391,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+432f39f8b901ea96,0,0.050000000000000044,legitimate,True,1.1742,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+4357ca545e34417a,0,0.050000000000000044,legitimate,True,1.0291,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+43a53ee39693822d,1,0.95,phishing,True,1.4412,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+43ece807d7238dd2,0,0.050000000000000044,legitimate,True,1.2636,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+44e9cc451a45ea99,1,0.95,phishing,True,1.6359,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+45824941c53a690a,1,0.95,phishing,True,1.0713,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+463cc69d2aee2d6b,1,0.95,phishing,True,1.7851,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+468f397d5609a0e8,0,0.050000000000000044,legitimate,True,1.5923,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+48105f9c7b2530c2,0,0.95,phishing,True,1.0386,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+48f22d7d1f9dfd37,1,0.95,phishing,True,1.6055,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+4904bf64631a6eaa,0,0.95,phishing,True,1.0373,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+4a3448449a51dc1f,0,0.95,phishing,True,1.1665,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+4bd9c66aa4cbf7bb,0,0.95,phishing,True,1.0914,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+4d395999f4c77f5a,1,0.95,phishing,True,1.169,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+4d3f1f38ff7c6190,0,0.95,phishing,True,1.6204,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+4d5442c7bb3f0611,0,0.95,phishing,True,1.1518,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+4d9d33cb35d5b4b5,0,0.050000000000000044,legitimate,True,1.1869,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+4dadd17aad945f3f,0,0.050000000000000044,legitimate,True,1.0118,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+4e4b6cc908f33d89,0,0.050000000000000044,legitimate,True,1.2052,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+4fc9e4f4137a1b8a,0,0.95,phishing,True,1.2769,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+4fe4c7e22417efa0,0,0.050000000000000044,legitimate,True,1.0364,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+4ff2dcf14c9a50ce,1,0.95,phishing,True,0.8936,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+50134bfab9e4b417,1,0.95,phishing,True,1.338,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+5162997c3a4b4b57,0,0.050000000000000044,legitimate,True,1.3532,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+523dc978dcf18c1b,0,0.050000000000000044,legitimate,True,1.1887,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+526b2dcd2bb1e5af,0,0.050000000000000044,legitimate,True,0.9711,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+52e3d2d08dc16e45,0,0.050000000000000044,legitimate,True,1.6892,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+53ab01f88d3556df,0,0.95,phishing,True,1.6513,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+54137f0e04aeff18,0,0.050000000000000044,legitimate,True,1.2671,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+54316c35c0bddff4,0,0.050000000000000044,legitimate,True,1.3952,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+545c9f81955ccc78,0,0.050000000000000044,legitimate,True,1.1758,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+549696828a51174b,0,0.050000000000000044,legitimate,True,1.3697,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+549909f7c3320238,0,0.050000000000000044,legitimate,True,1.4557,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+5506527855727e16,0,0.95,phishing,True,1.4823,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+5516c43322906737,0,0.95,phishing,True,0.971,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+566ad352bcd5f3ed,0,0.050000000000000044,legitimate,True,0.9944,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+566bbac8d101a25a,0,0.95,phishing,True,0.949,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+5699d0f296fd2f5e,0,0.050000000000000044,legitimate,True,0.9882,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+574a9763321a7bbb,0,0.050000000000000044,legitimate,True,0.9118,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+5787f8b61bf48eef,0,0.95,phishing,True,1.1823,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+57c797e487fb2fc5,0,0.050000000000000044,legitimate,True,1.0719,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+5839de052af1f899,0,0.95,phishing,True,1.012,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+58ed4084e3a4a060,0,0.050000000000000044,legitimate,True,1.123,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+5953bbe329ed498a,0,0.050000000000000044,legitimate,True,1.2232,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+5a4bfb80e95e7b89,0,0.95,phishing,True,1.0662,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+5b4bde43d6d5e902,0,0.050000000000000044,legitimate,True,1.1913,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+5b51fb439e4b2106,1,0.95,phishing,True,1.0339,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+5ba4678a234e8f89,0,0.050000000000000044,legitimate,True,1.2062,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+5c4bd94723be54b7,0,0.95,phishing,True,1.0551,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+5c53fbbc8a0a5596,0,0.050000000000000044,legitimate,True,0.9031,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+5df5cafcbd7e5c9b,1,0.95,phishing,True,1.1327,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+5e522ba99ab8d2ea,0,0.95,phishing,True,1.5811,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+5e71e0a98296d615,0,0.95,phishing,True,1.068,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+5f0d5bcfc60ccdfa,0,0.050000000000000044,legitimate,True,1.0053,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+60c3fb7eb6da003e,1,0.95,phishing,True,1.0425,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+61353c370e289f99,0,0.95,phishing,True,1.8297,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+6190b2af7fe253f0,0,0.050000000000000044,legitimate,True,1.2109,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+61d2ddb69a2d791e,1,0.95,phishing,True,1.0939,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+61d46e1140263e2c,1,0.95,phishing,True,1.409,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+62558f978f5963bb,0,0.95,phishing,True,1.1487,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+62e2f8c25f933997,0,0.050000000000000044,legitimate,True,1.1543,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+6322d0297f6983a2,1,0.95,phishing,True,0.939,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+636f2ddd1be75bf0,0,0.050000000000000044,legitimate,True,1.3484,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+638c4c9a0ed02f92,1,0.95,phishing,True,1.1959,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+63a0ad124038221b,0,0.010000000000000009,legitimate,True,1.4621,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.99
+}"
+644351df37e1e9b5,0,0.050000000000000044,legitimate,True,1.2072,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+6536be47ae7aa7aa,0,0.95,phishing,True,1.8265,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+65dfe6de7104ddf1,1,0.95,phishing,True,1.612,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+6741d3107f00b520,0,0.050000000000000044,legitimate,True,1.1792,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+6843e2ba5369e332,1,0.95,phishing,True,1.0777,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+6867b7756fa3e020,1,0.95,phishing,True,0.9994,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+696fe0e97fc2f955,0,0.050000000000000044,legitimate,True,1.5684,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+6a9122c688429df2,0,0.95,phishing,True,1.0529,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+6b09a3efae210806,1,0.95,phishing,True,0.9632,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+6baa4e08ae3feb7b,1,0.95,phishing,True,0.9668,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+6c094ab452b41c8a,1,0.95,phishing,True,0.935,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+6cf6c2123829b639,0,0.95,phishing,True,1.137,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+6d7ea89f57bd9be8,0,0.050000000000000044,legitimate,True,0.9215,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+6e6db338fef3f440,0,0.95,phishing,True,0.9013,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+6e79f732d7944e81,0,0.050000000000000044,legitimate,True,1.347,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+6fe34131dec9f99e,1,0.95,phishing,True,1.0969,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+6ffae2fec4c86052,0,0.95,phishing,True,0.9636,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+709616121e00bb4c,0,0.95,phishing,True,1.3758,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+70f1386b5ae4f472,0,0.95,phishing,True,1.0412,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+713082f8dbf30706,1,0.95,phishing,True,1.0947,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+7194d65902500723,0,0.95,phishing,True,1.6239,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+71b2bfd47f2c40f1,0,0.050000000000000044,legitimate,True,1.5982,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+71f07386aba61e7f,1,0.95,phishing,True,1.4182,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+72746270dbaddb3d,1,0.95,phishing,True,1.0259,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+7348d18f7acc14bf,0,0.050000000000000044,legitimate,True,0.9647,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+73aa33029966d7cb,0,0.95,phishing,True,0.8957,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+747a8f398395dde8,0,0.95,phishing,True,0.8694,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+75408025a49382c8,0,0.050000000000000044,legitimate,True,1.3678,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+767c6bf2c99496e0,0,0.050000000000000044,legitimate,True,1.4011,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+7690b1533922ca38,1,0.95,phishing,True,1.04,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+7717330f06710227,0,0.050000000000000044,legitimate,True,1.0804,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+784eb5df42535397,0,0.050000000000000044,legitimate,True,1.0387,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+785b0498a50a2090,1,0.95,phishing,True,1.0024,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+786b61cf7c3d6288,0,0.050000000000000044,legitimate,True,1.2,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+7b8f62d12dd3eaea,1,0.95,phishing,True,1.0874,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+7b96857b6744a4f5,0,0.050000000000000044,legitimate,True,1.588,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+7c80f0e0685ec19a,1,0.95,phishing,True,1.1741,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+7cc53d1217de3c9c,1,0.95,phishing,True,1.1409,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+7cc6793d75ec808a,0,0.95,phishing,True,0.9377,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+7da27058a11b5a88,1,0.95,phishing,True,0.9974,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+7de2ac38d092083d,0,0.050000000000000044,legitimate,True,1.0513,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+7f848ff27d75fb45,0,0.050000000000000044,legitimate,True,1.0657,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+80cb52cfb4a5edc1,0,0.050000000000000044,legitimate,True,1.2636,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+80dd226d11ef0610,0,0.050000000000000044,legitimate,True,1.0351,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+8109c03105c212bb,0,0.95,phishing,True,1.113,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+82dc1c81bf477540,1,0.95,phishing,True,1.4738,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+831a8f3be0c4f844,0,0.95,phishing,True,0.9853,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+8323278420397952,1,0.95,phishing,True,0.9119,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+832ab4ac0bc7549f,0,0.050000000000000044,legitimate,True,1.6259,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+8336580e02b4a5cc,1,0.95,phishing,True,1.4543,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+8387cd5a1b8a1659,0,0.050000000000000044,legitimate,True,1.1022,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+846d8f9dffd993f9,1,0.95,phishing,True,0.9173,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+84bfd08b7f4f9ace,0,0.050000000000000044,legitimate,True,1.1757,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+8572a517e6714aef,1,0.95,phishing,True,0.9832,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+8682a4ca689a3243,0,0.050000000000000044,legitimate,True,0.9176,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+873459ee4af385c6,0,0.050000000000000044,legitimate,True,0.9074,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+8742eae37cbad8cd,1,0.95,phishing,True,1.3975,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+87b45de75d772f98,1,0.95,phishing,True,0.9861,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+883046c0b4a7139d,0,0.95,phishing,True,1.047,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+88ae04b40a40ec1f,1,0.95,phishing,True,1.0415,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+88ed6002811b0c3f,1,0.95,phishing,True,0.9568,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+89c7c3a3f1999202,1,0.95,phishing,True,0.9586,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+8a23cd89ae875d86,0,0.95,phishing,True,1.0631,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+8afc1e74113014b6,1,0.050000000000000044,legitimate,True,1.0046,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+8b34adbd73e8a8b3,0,0.050000000000000044,legitimate,True,1.0707,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+8b472ab1f8afb272,0,0.95,phishing,True,1.7954,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+8b5873bc7b6e6151,1,0.95,phishing,True,1.1849,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+8c5e94db90c50316,1,0.95,phishing,True,1.0256,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+8cf941bba87bd590,0,0.050000000000000044,legitimate,True,1.0088,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+8db4478f45b87ed1,0,0.050000000000000044,legitimate,True,1.0989,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+8dfedfb5f4e25734,0,0.95,phishing,True,0.926,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+8e88f7186cb3343d,0,0.050000000000000044,legitimate,True,1.4395,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+90e27cf5751bfac5,0,0.95,phishing,True,1.0373,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+912f30c5b16efdd7,0,0.050000000000000044,legitimate,True,1.1788,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+9255e41cb0effe97,0,0.95,phishing,True,1.068,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+925c3ba8cde0b346,0,0.050000000000000044,legitimate,True,0.8957,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+93856f5c36a2e437,0,0.95,phishing,True,0.9399,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+9399da68bc87bf76,0,0.050000000000000044,legitimate,True,0.9553,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+93a31d952d63a38f,1,0.95,phishing,True,0.9903,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+9406cb01c93a17ed,1,0.95,phishing,True,1.0106,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+9462697c6d39b66b,0,0.050000000000000044,legitimate,True,1.1048,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+94f5650a55ab61d3,1,0.95,phishing,True,1.0844,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+961df3cf0953955f,1,0.95,phishing,True,1.0711,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+96ddfa58c87ea535,0,0.95,phishing,True,1.5037,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+970c9a54f71cce62,0,0.050000000000000044,legitimate,True,1.0243,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+9751cddb4048c8f7,1,0.95,phishing,True,1.7013,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+988ef5d9851aa3db,1,0.95,phishing,True,1.496,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+98ac1724df662ecd,0,0.050000000000000044,legitimate,True,1.0696,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+995453b8f3728d13,1,0.95,phishing,True,1.2029,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+9a8f065615f5a14e,1,0.95,phishing,True,0.9489,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+9ae89bff2a05603f,0,0.95,phishing,True,0.9013,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+9b4455af92e6077c,1,0.95,phishing,True,1.3439,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+9b521f712f80af7a,0,0.95,phishing,True,1.0387,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+9bd7edcc55e905f6,0,0.95,phishing,True,1.1079,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+9c1e86568b7c2403,0,0.95,phishing,True,1.0504,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+9cc5a983f6611bd7,0,0.95,phishing,True,1.185,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+9ced0c6433dbd32a,0,0.050000000000000044,legitimate,True,1.004,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+9d0204a2d5ddfc98,0,0.050000000000000044,legitimate,True,1.0716,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+9d8af77d8830dbfa,1,0.95,phishing,True,1.1139,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+9da25d5f24933ae9,1,0.95,phishing,True,1.0638,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+9debe5e0f8f4a9f6,0,0.050000000000000044,legitimate,True,1.0278,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+9e031fb3c3e35943,0,0.95,phishing,True,1.3655,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+9e341f24843a7a1a,0,0.050000000000000044,legitimate,True,1.4458,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+9fa66d76575bb27c,1,0.95,phishing,True,1.0643,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+a07604de1b481ac6,1,0.95,phishing,True,1.0831,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+a0c71f1c1fa08f1e,0,0.050000000000000044,legitimate,True,1.0865,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+a1593b6dc73c9009,1,0.95,phishing,True,1.0977,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+a1c17b03132f5c78,0,0.050000000000000044,legitimate,True,1.0993,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+a229a5ef12616c7b,1,0.95,phishing,True,0.9731,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+a24a31238c34dc2a,0,0.95,phishing,True,0.9446,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+a2e2b991a79eac51,0,0.050000000000000044,legitimate,True,1.5324,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+a3604891e6ec029a,0,0.95,phishing,True,1.6645,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+a3de14632560ef5b,0,0.95,phishing,True,0.9886,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+a4a2c5c298bbe0ac,0,0.050000000000000044,legitimate,True,1.4579,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+a4f748e9aeec451a,1,0.95,phishing,True,1.0644,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+a5aee704d6ef043a,1,0.95,phishing,True,1.0026,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+a5d281533b761f65,1,0.95,phishing,True,1.2473,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+a6073315a35b395f,0,0.050000000000000044,legitimate,True,1.466,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+a72a99d14f32db86,0,0.95,phishing,True,1.1692,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+a7bcf60543aafbd7,0,0.050000000000000044,legitimate,True,1.0747,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+a82e78774b6b744b,1,0.95,phishing,True,1.043,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+a89ccde1363dd24b,0,0.050000000000000044,legitimate,True,0.9928,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+a92609bd7a75a957,0,0.050000000000000044,legitimate,True,0.9938,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+a966507e346908d5,0,0.95,phishing,True,0.9257,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+a98eb73c95e71cca,0,0.050000000000000044,legitimate,True,1.4413,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+aa0286effa423d66,0,0.050000000000000044,legitimate,True,1.1742,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+aa49addb4028f414,1,0.95,phishing,True,1.0956,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+aabfdaab1827f899,0,0.050000000000000044,legitimate,True,1.3654,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+aaf8ef97e03652ca,0,0.050000000000000044,legitimate,True,1.1037,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+aba8443654e4baa3,1,0.95,phishing,True,1.4667,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+abe4db7bedb99ed7,0,0.050000000000000044,legitimate,True,1.1757,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+ad21d6c7486de701,0,0.050000000000000044,legitimate,True,0.9841,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+ada6d9b16e82ed20,0,0.050000000000000044,legitimate,True,1.0207,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+aea0364fe66c648c,0,0.95,phishing,True,1.1286,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+af130b4abd32c868,0,0.050000000000000044,legitimate,True,1.1763,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+afd892705429459e,0,0.050000000000000044,legitimate,True,1.1132,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+b009345d3656f9d8,1,0.95,phishing,True,0.9297,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+b06cac5308edd409,0,0.050000000000000044,legitimate,True,1.0049,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+b167e1ae2d1e4ac6,0,0.050000000000000044,legitimate,True,1.1158,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+b1d44afe64e30b5c,0,0.95,phishing,True,1.1778,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+b1e70fedad7dbd81,0,0.050000000000000044,legitimate,True,1.5238,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+b1f3678d9d71bb36,0,0.050000000000000044,legitimate,True,1.2151,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+b27d7cc15a6ed831,0,0.95,phishing,True,1.0652,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+b2f3c0777a90b4d1,0,0.050000000000000044,legitimate,True,1.2483,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+b35372b2e9ce3bf3,1,0.95,phishing,True,0.949,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+b36128a213c5d07b,0,0.95,phishing,True,0.9376,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+b411e23c65d5e104,0,0.050000000000000044,legitimate,True,0.9954,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+b43ad10ab4986633,0,0.050000000000000044,legitimate,True,1.6509,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+b4f51bb574f96b02,1,0.95,phishing,True,1.0702,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+b5340f34c0247ecb,1,0.95,phishing,True,1.3383,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+b55af8cfaae395bf,1,0.95,phishing,True,0.975,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+b5a5d8c0a9ee06b4,1,0.95,phishing,True,1.315,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+b6292e32f04cd321,0,0.95,phishing,True,1.1937,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+b71e667a524b10ff,0,0.050000000000000044,legitimate,True,0.9888,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+b71f0671178a89e5,1,0.95,phishing,True,1.0844,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+b734da33fa58fbc5,0,0.050000000000000044,legitimate,True,1.0215,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+b9205c9c64375587,0,0.050000000000000044,legitimate,True,1.0727,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+b95fde83f801a0e4,0,0.050000000000000044,legitimate,True,0.9525,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+ba052e794f53d364,1,0.95,phishing,True,0.9711,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+ba1dbd2f9cc65230,0,0.050000000000000044,legitimate,True,1.0796,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+bac15ec31b25e5ed,0,0.95,phishing,True,1.133,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+bae08fd87b268f97,0,0.050000000000000044,legitimate,True,1.4149,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+bb6810fb08f16c2c,1,0.95,phishing,True,1.14,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+bb8cc55b618802ac,1,0.95,phishing,True,1.4936,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+bc52ecc70250be0f,0,0.95,phishing,True,1.0097,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+bc631cfaaabc66b2,1,0.95,phishing,True,1.195,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+bd1bf6e8e0efa6aa,0,0.95,phishing,True,1.1132,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+bda15587148d4b0c,0,0.050000000000000044,legitimate,True,1.5084,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+be960d3220621a4f,1,0.95,phishing,True,1.5282,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+bf72162a46592291,1,0.95,phishing,True,1.1066,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+bfecba93f4611547,0,0.050000000000000044,legitimate,True,1.0975,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+bff2c397bc9805fc,0,0.050000000000000044,legitimate,True,1.4493,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+c08d5827206cc331,0,0.95,phishing,True,1.1584,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+c13a3d6a65a85159,1,0.95,phishing,True,1.0717,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+c20b5acb9904f049,1,0.95,phishing,True,0.9785,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+c21d07531cf8935d,0,0.050000000000000044,legitimate,True,1.159,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+c2784b2b4c408036,0,0.050000000000000044,legitimate,True,0.9406,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+c2efd0f215392fab,1,0.95,phishing,True,0.9896,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+c3138268b54143ad,0,0.95,phishing,True,1.0216,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+c3a0a23833392138,1,0.95,phishing,True,1.054,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+c4c7510a9e79017a,1,0.95,phishing,True,0.9907,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+c5419cd2f371a209,0,0.050000000000000044,legitimate,True,1.4329,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+c56f6d53a17e8fa8,0,0.050000000000000044,legitimate,True,1.4579,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+c5e0d34a4d9fec55,0,0.95,phishing,True,1.0387,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+c65cd934c00c277d,1,0.95,phishing,True,0.9118,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+c6bb653b6becff4a,0,0.95,phishing,True,0.89,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+c749989269c901a8,0,0.050000000000000044,legitimate,True,1.181,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+c7854ec456cf9bac,1,0.95,phishing,True,1.011,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+c8b8dcbde2172494,0,0.95,phishing,True,1.576,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+ca7909737907bf3d,0,0.050000000000000044,legitimate,True,1.3822,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+cb2a9b3463a89a9f,0,0.050000000000000044,legitimate,True,1.81,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+cb634f9f01c7ecca,0,0.95,phishing,True,1.1473,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+cbf91812596a41d2,0,0.95,phishing,True,1.2032,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+cc01bf3fe6448a9a,0,0.95,phishing,True,1.2158,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+cc0eda6ce15e07a3,0,0.050000000000000044,legitimate,True,1.364,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+cc56cd8795881a65,0,0.95,phishing,True,1.1206,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+cca2f041be061b30,0,0.95,phishing,True,1.0036,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+ccb6155c823ad9b3,0,0.050000000000000044,legitimate,True,0.9379,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+ccc133e63c929f26,0,0.050000000000000044,legitimate,True,1.4615,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+ce1ef893bf2e01d7,0,0.95,phishing,True,1.7379,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+ce685333c4f1d165,0,0.050000000000000044,legitimate,True,1.4635,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+cf2ca0069054202d,1,0.95,phishing,True,1.0252,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+cfa45d3976175743,0,0.050000000000000044,legitimate,True,1.4278,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+d0c2a4d6caeee11e,0,0.050000000000000044,legitimate,True,1.0135,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+d0dca6d38703f10d,1,0.95,phishing,True,0.984,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+d1066bed46858682,0,0.050000000000000044,legitimate,True,1.1282,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+d2d5b676f5829a41,1,0.95,phishing,True,1.5005,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+d3a4b7277ef29c58,1,0.95,phishing,True,1.1451,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+d3b393876d5fdfe4,0,0.050000000000000044,legitimate,True,1.2296,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+d4c1f4de297bcd5d,0,0.050000000000000044,legitimate,True,1.4693,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+d4c7d515d7685a3c,0,0.050000000000000044,legitimate,True,1.1981,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+d4cf1d420a95d622,1,0.95,phishing,True,1.1081,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+d6920b5d911456a7,1,0.95,phishing,True,1.1019,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+d82985b00a32a71d,0,0.050000000000000044,legitimate,True,1.3182,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+d8a71f3e9a4ebe5c,0,0.050000000000000044,legitimate,True,1.4506,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+d8cedb177a5cd4be,0,0.050000000000000044,legitimate,True,1.119,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+da84ce8c93cc1c0e,1,0.95,phishing,True,0.9835,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+dae00825e9c8052f,0,0.95,phishing,True,1.0378,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+db13fcfc61b446be,0,0.95,phishing,True,1.0582,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+db25b1bd6827fae3,0,0.050000000000000044,legitimate,True,1.1604,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+db7688b2c88658a6,1,0.95,phishing,True,1.0606,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+dc39f21985b7aea7,0,0.050000000000000044,legitimate,True,1.5436,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+dc97c646efd254d2,0,0.050000000000000044,legitimate,True,1.5081,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+de2c8cdcc31df197,0,0.95,phishing,True,1.02,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+de645d20b41c06c9,1,0.95,phishing,True,1.5652,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+deb3aaec115dd96b,1,0.95,phishing,True,1.2527,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+def1094cfe7ec697,1,0.95,phishing,True,1.151,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+dfa9cce2216cc9c3,1,0.95,phishing,True,1.1085,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+dff6b12f59623dd9,1,0.95,phishing,True,1.0463,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+e02417322a99f0c7,0,0.050000000000000044,legitimate,True,1.2132,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+e0baa96f18182667,1,0.95,phishing,True,0.9419,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+e17a14f66f5e69aa,1,0.95,phishing,True,0.9827,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+e1c2f554be35dd1e,0,0.95,phishing,True,1.4028,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+e1d8a34754343a08,0,0.050000000000000044,legitimate,True,1.3012,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+e1ec21cb7bb8fe48,1,0.95,phishing,True,1.0795,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+e22230f04e1f9ff2,0,0.95,phishing,True,1.0817,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+e29bf1843efc81bd,0,0.050000000000000044,legitimate,True,1.0639,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+e31d4b53ded51465,0,0.050000000000000044,legitimate,True,1.0937,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+e33684c6bf9ad723,0,0.95,phishing,True,1.0702,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+e359a558363a2eba,1,0.95,phishing,True,1.4155,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+e3993dae7fed6fee,1,0.95,phishing,True,1.0095,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+e4785c7ba63848fd,0,0.050000000000000044,legitimate,True,1.4667,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+e6dcc3fd864759c8,0,0.050000000000000044,legitimate,True,1.6462,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+e77b818e94f47c12,1,0.95,phishing,True,1.0441,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+e8a66e8ab0a8af87,0,0.050000000000000044,legitimate,True,1.3399,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+e8ef6cad639632a3,0,0.050000000000000044,legitimate,True,1.21,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+e8f29c6aedfe18ab,1,0.95,phishing,True,1.2363,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+eaedcaae2b573426,0,0.050000000000000044,legitimate,True,1.2563,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+eb92011fd82df93f,0,0.050000000000000044,legitimate,True,1.1274,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+ed63f1895189d2b5,0,0.95,phishing,True,0.9807,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+eee0a30b2a0d47f6,0,0.95,phishing,True,1.0317,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+eef7ff517cf1e4f7,0,0.050000000000000044,legitimate,True,1.5181,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+efd97355516a914f,1,0.95,phishing,True,1.5341,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+efdaae6254bd286a,0,0.050000000000000044,legitimate,True,1.4327,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+f09866ce896238d2,1,0.95,phishing,True,0.9572,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+f0d9108e9a786412,1,0.95,phishing,True,0.9179,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+f1a16793ca6ac507,0,0.050000000000000044,legitimate,True,0.9752,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+f23d9304c8b0dfe8,0,0.050000000000000044,legitimate,True,1.511,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+f382c2c6e01ae71e,1,0.95,phishing,True,1.5868,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+f3b6c1657ea37eaa,0,0.050000000000000044,legitimate,True,1.5485,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+f3c4141bc41e8d22,1,0.95,phishing,True,1.5181,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+f3f3753a8a31b149,0,0.050000000000000044,legitimate,True,1.0749,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+f40449675472a7a2,0,0.050000000000000044,legitimate,True,0.9805,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+f45165012b878c63,0,0.050000000000000044,legitimate,True,1.1772,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+f4b657cb373929ec,0,0.050000000000000044,legitimate,True,1.2356,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+f4e1f433f877d927,1,0.95,phishing,True,0.9426,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+f5371249af08b624,1,0.95,phishing,True,0.9117,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+f60317226ac9140a,1,0.95,phishing,True,0.9898,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+f76598b53fbcf0a0,0,0.95,phishing,True,0.9679,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+f79ecb90a087c64d,0,0.95,phishing,True,1.1261,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+f7b7fdc00422f968,0,0.050000000000000044,legitimate,True,1.1436,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+f8698f0564eb8096,0,0.050000000000000044,legitimate,True,0.937,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+f8f7e0dccbb7135d,1,0.95,phishing,True,1.0514,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+f90ee62f0beb8970,0,0.050000000000000044,legitimate,True,1.0935,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+f95a5055b97c2344,0,0.050000000000000044,legitimate,True,1.0122,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+fa5c24607652cb49,1,0.95,phishing,True,1.0647,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+faa978d1a63737b3,1,0.95,phishing,True,1.2016,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+fb5f6896bc5bfa90,0,0.050000000000000044,legitimate,True,1.0778,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+fb5feef652240f9b,0,0.050000000000000044,legitimate,True,1.078,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+fd0768c4d88b97b4,0,0.050000000000000044,legitimate,True,0.9878,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+fe0be545bf5ff522,1,0.95,phishing,True,0.945,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+fe3bdf3bc7a96509,1,0.95,phishing,True,1.0261,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+fe97980943e03a54,0,0.95,phishing,True,0.9483,"{
+  ""label"": ""phishing"",
+  ""confidence"": 0.95
+}"
+fed00be715c56743,0,0.050000000000000044,legitimate,True,1.131,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"
+ff319711426af61e,0,0.050000000000000044,legitimate,True,1.1827,"{
+  ""label"": ""legitimate"",
+  ""confidence"": 0.95
+}"

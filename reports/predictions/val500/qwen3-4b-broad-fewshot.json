@@ -1,0 +1,30 @@
+{
+  "model": "qwen3-4b-broad-fewshot",
+  "threshold": 0.5,
+  "hardware": "gpu",
+  "definition": "broad",
+  "mode": "few",
+  "few_shot_ids": [
+    "1688d79d4c7f0299",
+    "6de7378d3a39b6f2",
+    "6ec76504ed4af0f3",
+    "c294ce482f479e90"
+  ],
+  "llm": "qwen3:4b",
+  "val500_f1": 0.7549668874172185,
+  "val500_precision": 0.6129032258064516,
+  "val500_recall": 0.9827586206896551,
+  "val500_roc_auc": 0.8257351385656866,
+  "val500_pr_auc": 0.6083359288097886,
+  "val500_threshold": 0.5,
+  "val500_tp": 171,
+  "val500_fp": 108,
+  "val500_fn": 3,
+  "val500_tn": 218,
+  "latency_ms_median": 1159.6509499358945,
+  "latency_ms_p95": 1689.3197899858924,
+  "total_minutes": 10.363502834977892,
+  "invalid_rate": 0.0,
+  "retry_rate": 0.0,
+  "prompt_tokens_median": 956.5
+}

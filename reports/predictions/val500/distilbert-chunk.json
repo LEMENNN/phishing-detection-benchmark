@@ -1,0 +1,6 @@
+{
+  "model": "distilbert-chunk",
+  "threshold": 0.9997262358665466,
+  "latency_ms_median": 9.474300022702664,
+  "hardware": "gpu"
+}
