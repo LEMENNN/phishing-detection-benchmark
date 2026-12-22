@@ -6,7 +6,7 @@
 
 Benchmark de 5 détecteurs de phishing sur les mêmes données : TF-IDF + régression logistique, XGBoost, DistilBERT fine-tuné, et qwen3 en zero-shot et few-shot. On compare la qualité (F1, rappel, ROC-AUC), la latence, le coût et la généralisation à un corpus jamais vu.
 
-> **Statut : en construction (phase 4 sur 7 en cours : LLM en zero-shot et few-shot).** Feuille de route : [`docs/ROADMAP.md`](docs/ROADMAP.md).
+> **Statut : en construction (phase 4 sur 7 terminée : LLM en zero-shot et few-shot).** Feuille de route : [`docs/ROADMAP.md`](docs/ROADMAP.md).
 
 ## Conclusion
 
@@ -36,6 +36,28 @@ CPU : 4 cœurs d'une machine cloud. GPU : RTX 3050 Laptop (4 Go), dont le fine-t
 | ![Courbes truncate](reports/figures/distilbert-truncate_learning_curves.png) | ![Courbes chunk](reports/figures/distilbert-chunk_learning_curves.png) |
 
 **Sur-apprentissage corrigé.** La première configuration (5 époques, meilleure époque choisie sur le F1 de validation) sur-apprenait dès la 2ᵉ époque : la perte de validation remontait (à droite) et les probabilités saturaient près de 0 ou 1, d'où un seuil choisi à 0,003. Avec 3 époques et une sélection sur la perte de validation, celle-ci baisse à chaque époque (à gauche) et le seuil remonte à 0,04. Le F1 de validation passe de 0,984 à 0,982, dans la marge d'incertitude ; l'ancien chiffre était d'ailleurs flatteur, puisque l'époque avait été choisie sur ce même F1 (résumé archivé dans [`reports/runs/archive/`](reports/runs/archive/)).
+
+### Les 5 modèles sur 500 emails communs (validation)
+
+Le LLM est trop lent pour classer toute la validation : les modèles sont comparés sur les 500 mêmes emails (174 phishing, 326 légitimes), tirés de la validation pour ne pas ouvrir le test. Détail et prédictions email par email dans [`reports/val500_results.md`](reports/val500_results.md) et [`reports/predictions/val500/`](reports/predictions/val500/).
+
+| Modèle | F1 | Précision | Rappel | ROC-AUC | Latence / email | Coût / 1 000 emails |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| DistilBERT fine-tuné, début de l'email | 0,989 | 0,989 | 0,989 | 1,000 | 8 ms (GPU) | 0,00005 € |
+| TF-IDF + régression logistique | 0,983 | 0,983 | 0,983 | 0,998 | 1,3 ms (CPU) | 0,000003 € |
+| XGBoost | 0,971 | 0,966 | 0,977 | 0,998 | 3,9 ms (CPU) | 0,000008 € |
+| qwen3 4B, zero-shot, définition stricte | 0,837 | 0,733 | 0,977 | 0,894 | 1,2 s (GPU) | 0,0066 € |
+| qwen3 4B, few-shot, définition large | 0,755 | 0,613 | 0,983 | 0,826 | 1,2 s (GPU) | 0,0064 € |
+
+Coût : énergie consommée sur la machine locale (hypothèses dans [`configs/cost.yaml`](configs/cost.yaml)). Les 4 variantes de qwen3 sont dans le rapport détaillé ; aucune réponse n'a été invalide grâce au schéma JSON imposé.
+
+- **Le LLM généraliste est loin derrière** : F1 de 0,74 à 0,84 contre 0,97 à 0,99, pour une latence 140 fois plus élevée que DistilBERT et un coût 2 500 fois plus élevé que la régression logistique.
+- **Il ne rate presque aucun phishing** (4 sur 174), **mais il crie au loup** : il signale 19 % à 36 % des emails légitimes selon la variante. Ses fausses alertes sont des emails ordinaires (discussions de travail chez Enron, fils de listes de diffusion techniques, emails transférés) : il ne tombe pas dans les artefacts de source, il sur-réagit.
+- **Ni les exemples ni la définition n'aident.** Le few-shot fait baisser le F1 (0,84 à 0,74 avec la définition stricte), et la définition large, alignée sur les étiquettes du dataset, ne fait pas mieux. Le problème n'est donc pas la frontière entre spam et phishing, mais les emails normaux.
+- **Ses jugements sont instables** : sur 160 emails légitimes signalés par au moins une variante, seuls 38 le sont par les quatre.
+- Le seuil du LLM est fixé à 0,5, sans réglage sur la validation contrairement aux autres modèles. Avec un ROC-AUC de 0,82 à 0,89, aucun seuil ne comblerait l'écart.
+
+qwen3 tourne à 66 % sur le GPU et 34 % sur le processeur : avec un contexte de 4 096 tokens, il occupe 3,5 Go et ne tient pas entièrement dans les 4 Go de la carte.
 
 ### Final (test gelé)
 
@@ -153,6 +175,7 @@ Le détail est dans [`data/processed/cleaning_report.json`](data/processed/clean
 - La classe « phishing » du dataset mélange hameçonnage et spam commercial ; les résultats portent sur cette définition.
 - Les emails légitimes viennent de quelques corpus publics anciens (Enron, Ling-Spam, SpamAssassin) dont le vocabulaire et la mise en forme sont reconnaissables.
 - Les probabilités de DistilBERT restent peu calibrées (seuil optimal à 0,04) : un seuil choisi sur la validation peut mal se transposer à un autre corpus.
+- Un seul LLM a été testé (qwen3 4B, quantifié, sur un GPU de 4 Go) : un modèle plus grand ou hébergé ferait probablement mieux, pour un coût et une latence plus élevés encore.
 - Le signe des importances SHAP affiché pour XGBoost est l'effet moyen quand la feature est présente : une approximation pour les features continues.
 - Après déduplication, 1,3 % des emails du test partagent encore leurs 300 premiers caractères avec un email du train : variantes d'une même campagne de spam ou newsletters au même en-tête.
 

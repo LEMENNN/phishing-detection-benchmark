@@ -116,10 +116,10 @@ Fini quand : le modèle fine-tuné est sauvegardé et évalué sur la validation
 
 Objectif : mesurer ce que vaut un LLM généraliste sans entraînement.
 
-- [ ] Modèles 4 et 5 : qwen3 via Ollama, en zero-shot puis avec 4 exemples (few-shot)
+- [x] Modèles 4 et 5 : qwen3 via Ollama, en zero-shot puis avec 4 exemples (few-shot)
 - [x] Sortie structurée (JSON : label + confiance) et gestion des réponses invalides
-- [ ] Évaluer sur un sous-échantillon stratifié de 500 emails (de la validation pour la mise au point, le test restant gelé jusqu'à la phase 5) : sur ton GPU, un 8B prend de l'ordre de la minute par réponse, donc tester un 4B et mesurer
-- [ ] Mesurer la latence médiane par email et estimer le coût pour 1 000 emails
+- [x] Évaluer sur un sous-échantillon stratifié de 500 emails (de la validation pour la mise au point, le test restant gelé jusqu'à la phase 5) : sur ton GPU, un 8B prend de l'ordre de la minute par réponse, donc tester un 4B et mesurer
+- [x] Mesurer la latence médiane par email et estimer le coût pour 1 000 emails
 
 Fini quand : les 5 modèles ont des scores sur le même sous-échantillon.
 
