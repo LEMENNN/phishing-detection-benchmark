@@ -57,15 +57,16 @@ def save_predictions(
     scores: np.ndarray,
     meta: dict[str, Any],
     extra: dict[str, list[Any]] | None = None,
+    directory: Path = PREDICTIONS_DIR,
 ) -> Path:
     """Écrit les prédictions d'un modèle (`<nom>.csv`) et ses métadonnées (`<nom>.json`).
 
     `meta` doit contenir `threshold`, `latency_ms_median` et `hardware` (`cpu` ou `gpu`).
     """
-    PREDICTIONS_DIR.mkdir(parents=True, exist_ok=True)
+    directory.mkdir(parents=True, exist_ok=True)
     frame = pd.DataFrame({"email_id": email_ids, "label": labels, "score": scores, **(extra or {})})
-    frame.to_csv(PREDICTIONS_DIR / f"{name}.csv", index=False)
-    path = PREDICTIONS_DIR / f"{name}.json"
+    frame.to_csv(directory / f"{name}.csv", index=False)
+    path = directory / f"{name}.json"
     path.write_text(json.dumps({"model": name, **meta}, indent=2, default=str) + "\n")
     return path
 

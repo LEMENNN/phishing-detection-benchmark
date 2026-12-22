@@ -34,3 +34,9 @@ few_shot:
 subsample:
   split: val
   size: 500
+
+# Variantes figées pour l'évaluation finale (phase 5) : les meilleures sur les 500 emails de
+# validation, une par mode (zero-shot : définition stricte ; few-shot : définition large).
+final_variants:
+  - strict zero
+  - broad few

@@ -108,9 +108,28 @@ def compare(
 
 
 @app.command()
-def evaluate() -> None:
-    """Évalue les modèles et génère `reports/results.md`."""
-    _not_implemented("phase 5")
+def evaluate(
+    set_name: str = typer.Option(
+        "test", "--set", help="test, test500, ceas08, ceas08_500, nazario5 ou nazario5_500"
+    ),
+    llm: bool = typer.Option(False, help="Évalue les variantes figées du LLM (ensembles _500)."),
+) -> None:
+    """Évaluation finale d'un ensemble avec les modèles figés (le test n'est ouvert qu'une fois)."""
+    from phishbench.evaluation import final
+
+    if llm:
+        for definition, mode in final.final_variants():
+            final.evaluate_llm(set_name, definition, mode)
+    else:
+        final.evaluate_trained(set_name)
+
+
+@app.command()
+def report() -> None:
+    """Écrit `reports/results.md` et les figures finales à partir des prédictions."""
+    from phishbench.evaluation.report import write_report
+
+    typer.echo(f"Rapport écrit dans {write_report()}")
 
 
 @app.command()
