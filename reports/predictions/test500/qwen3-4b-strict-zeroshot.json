@@ -1,0 +1,8 @@
+{
+  "model": "qwen3-4b-strict-zeroshot",
+  "threshold": 0.5,
+  "latency_ms_median": 1122.0552999875508,
+  "hardware": "gpu",
+  "invalid_rate": 0.0,
+  "few_shot_ids": []
+}

@@ -1,0 +1,13 @@
+{
+  "model": "qwen3-4b-broad-fewshot",
+  "threshold": 0.5,
+  "latency_ms_median": 1233.0703500192612,
+  "hardware": "gpu",
+  "invalid_rate": 0.0,
+  "few_shot_ids": [
+    "1688d79d4c7f0299",
+    "6de7378d3a39b6f2",
+    "6ec76504ed4af0f3",
+    "c294ce482f479e90"
+  ]
+}

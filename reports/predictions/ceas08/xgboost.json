@@ -1,0 +1,6 @@
+{
+  "model": "xgboost",
+  "threshold": 0.5058334469795227,
+  "latency_ms_median": 3.6248500691726804,
+  "hardware": "cpu"
+}

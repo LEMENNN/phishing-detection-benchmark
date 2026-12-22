@@ -1,0 +1,6 @@
+{
+  "model": "logreg",
+  "threshold": 0.49231845140457153,
+  "latency_ms_median": 0.7421000045724213,
+  "hardware": "cpu"
+}

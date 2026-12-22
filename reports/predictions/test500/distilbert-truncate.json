@@ -1,0 +1,6 @@
+{
+  "model": "distilbert-truncate",
+  "threshold": 0.03919513151049614,
+  "latency_ms_median": 8.349399955477566,
+  "hardware": "gpu"
+}
