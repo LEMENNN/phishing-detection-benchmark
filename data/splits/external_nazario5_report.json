@@ -1,0 +1,10 @@
+{
+  "dataset": "nazario5",
+  "file": "Nazario_5.csv",
+  "n_raw": 3063,
+  "n_after_cleaning": 2906,
+  "n_seen_in_main_dataset": 261,
+  "n_final": 2645,
+  "n_phishing": 1438,
+  "n_legitimate": 1207
+}

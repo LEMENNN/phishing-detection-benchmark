@@ -1,0 +1,10 @@
+{
+  "dataset": "ceas08",
+  "file": "CEAS_08.csv",
+  "n_raw": 39154,
+  "n_after_cleaning": 31639,
+  "n_seen_in_main_dataset": 0,
+  "n_final": 2000,
+  "n_phishing": 986,
+  "n_legitimate": 1014
+}

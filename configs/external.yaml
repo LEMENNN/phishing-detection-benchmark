@@ -1,0 +1,24 @@
+# Généralisation : corpus jamais vus à l'entraînement, évalués tels quels (phase 5).
+# Source : Phishing Email Curated Datasets (Champa, Rabbi et Zibran, Zenodo 8339691, CC BY 4.0),
+# via un miroir Hugging Face aux fichiers identiques à l'original (sommes MD5 vérifiées).
+repo_id: kudzaiprichard/aura-phishing-email-corpus
+revision: 539567cee21d03c83bd2fb1b142c18a80904eb72
+raw_dir: data/raw/external
+processed_dir: data/processed/external
+
+datasets:
+  # Compétition anti-spam CEAS 2008 : spam surtout commercial, légitimes issus de listes de
+  # diffusion de logiciels libres. Même tâche que notre dataset, autre source et autre période.
+  ceas08:
+    file: CEAS_08.csv
+    sample: 2000
+  # Vrai hameçonnage (corpus de José Nazario, 2005-2022) mêlé d'emails légitimes Enron.
+  # Les légitimes recoupent notre entraînement : la mesure utile est le rappel sur le phishing.
+  nazario5:
+    file: Nazario_5.csv
+    sample: null        # tout le corpus restant après nettoyage
+    drop_subjects:
+      - "DON'T DELETE THIS MESSAGE -- FOLDER INTERNAL DATA"   # en-tête technique de boîte mbox
+
+# Sous-échantillon stratifié de chaque corpus pour le LLM (trop lent pour tout classer)
+llm_sample: 500
